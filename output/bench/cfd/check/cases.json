@@ -1,0 +1,80 @@
+{
+  "duct_12": {
+    "shape": {
+      "kind": "pipe",
+      "length": 40.0,
+      "rise": 9.2,
+      "gap": 7.0,
+      "blade": 1.2,
+      "count": 8,
+      "width": 188.0,
+      "height": 80.0,
+      "sidewall": 2.4,
+      "tip": 0.0
+    },
+    "speed": 1.0,
+    "resolution": 12,
+    "entry": 25.0,
+    "exit": 55.0,
+    "steps": 2500,
+    "scheme": "linearUpwind",
+    "transient": false,
+    "duration": 0.4,
+    "step": 5e-05,
+    "write_interval": 0.005,
+    "relax": 0.65,
+    "max_co": 0.55
+  },
+  "duct_24": {
+    "shape": {
+      "kind": "pipe",
+      "length": 40.0,
+      "rise": 9.2,
+      "gap": 7.0,
+      "blade": 1.2,
+      "count": 8,
+      "width": 188.0,
+      "height": 80.0,
+      "sidewall": 2.4,
+      "tip": 0.0
+    },
+    "speed": 1.0,
+    "resolution": 24,
+    "entry": 25.0,
+    "exit": 55.0,
+    "steps": 2500,
+    "scheme": "linearUpwind",
+    "transient": false,
+    "duration": 0.4,
+    "step": 5e-05,
+    "write_interval": 0.005,
+    "relax": 0.65,
+    "max_co": 0.55
+  },
+  "duct_48": {
+    "shape": {
+      "kind": "pipe",
+      "length": 40.0,
+      "rise": 9.2,
+      "gap": 7.0,
+      "blade": 1.2,
+      "count": 8,
+      "width": 188.0,
+      "height": 80.0,
+      "sidewall": 2.4,
+      "tip": 0.0
+    },
+    "speed": 1.0,
+    "resolution": 48,
+    "entry": 25.0,
+    "exit": 55.0,
+    "steps": 2500,
+    "scheme": "linearUpwind",
+    "transient": false,
+    "duration": 0.4,
+    "step": 5e-05,
+    "write_interval": 0.005,
+    "relax": 0.65,
+    "max_co": 0.55
+  }
+}

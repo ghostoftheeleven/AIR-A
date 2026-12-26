@@ -1,0 +1,290 @@
+<div id="air-a-orbits" lang="ru">
+  <style>
+    #air-a-orbits {container-type:inline-size;display:grid;gap:12px;--path:var(--viz-series-1);--force:var(--viz-series-2);--edge:color-mix(in srgb,var(--foreground) 34%,var(--background));--soft:color-mix(in srgb,var(--foreground) 12%,var(--background));--orb:color-mix(in srgb,var(--path) 12%,var(--background))}
+    #air-a-orbits .aa-head {padding-right:86px}
+    #air-a-orbits .aa-body {display:grid;grid-template-columns:1fr 1.06fr;gap:20px;align-items:center}
+    #air-a-orbits .aa-view {display:block;width:100%;height:258px;min-width:0}
+    #air-a-orbits .aa-values {display:grid;gap:8px;min-width:0}
+    #air-a-orbits .aa-line {display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+    #air-a-orbits .aa-v {white-space:nowrap;font-weight:500}
+    #air-a-orbits .aa-time {font-size:1.55em;line-height:1.1}
+    #air-a-orbits .aa-key {display:inline-block;width:19px;height:7px;vertical-align:1px;margin-right:6px;border-bottom:2px solid var(--path)}
+    #air-a-orbits .aa-other {border-bottom:2px dashed var(--force)}
+    #air-a-orbits .aa-group {display:grid;gap:5px}
+    #air-a-orbits .aa-panel:not([hidden]) {display:grid;gap:12px}
+    #air-a-orbits .aa-room {width:100%;height:258px;display:block;min-width:0}
+    @container (max-width:560px){
+      #air-a-orbits .aa-body {grid-template-columns:minmax(0,1fr);gap:8px}
+      #air-a-orbits .aa-view, #air-a-orbits .aa-room {height:219px}
+      #air-a-orbits .aa-values {gap:5px}
+    }
+  </style>
+  <div class="nav nav-pills" role="tablist" aria-label="Движение аппарата">
+    <button class="nav-link active" id="aa-height-tab" role="tab" type="button" aria-controls="aa-height-panel" aria-selected="true">Высота</button>
+    <button class="nav-link" id="aa-orbit-tab" role="tab" type="button" aria-controls="aa-orbit-panel" aria-selected="false">Облёт</button>
+  </div>
+  <div class="aa-panel" role="tabpanel" id="aa-height-panel" aria-labelledby="aa-height-tab">
+    <div class="aa-head">
+      <h2>Высота центра над полом</h2>
+      <div class="text-small text-muted">Старт с 1,20 м · Нейтральная плавучесть · Штиль</div>
+    </div>
+    <div class="aa-group">
+      <label class="aa-line" for="aa-room-height"><span>Высота потолка</span><output class="tabular-nums aa-v" data-ceiling></output></label>
+      <input id="aa-room-height" class="form-range" type="range" min="220" max="340" value="260" step="5">
+    </div>
+    <div class="aa-group">
+      <label class="aa-line" for="aa-room-goal"><span>Желаемая высота</span><output class="tabular-nums aa-v" data-goal></output></label>
+      <input id="aa-room-goal" class="form-range" type="range" min="67" max="193" value="170" step="1">
+    </div>
+    <div class="aa-body">
+      <svg class="aa-room" role="img" aria-label="Вид сбоку. Заданный уровень отмечен пунктиром. Стрелка показывает вертикальную тягу.">
+        <g data-room></g>
+      </svg>
+      <div class="aa-values tabular-nums" aria-live="polite" aria-atomic="true">
+        <div class="aa-line"><span>Верхний предел</span><span class="aa-v aa-time" data-max-z></span></div>
+        <div class="text-small text-muted">Пример с габаритом 94 см и зазором 20 см</div>
+        <div class="aa-line"><span>Пик тяги по вертикали</span><span class="aa-v" data-lift-peak></span></div>
+        <div class="aa-line"><span>На канал при 30°</span><span class="aa-v" data-each></span></div>
+        <hr>
+        <div class="aa-line"><span data-phase></span><span class="aa-v" data-position></span></div>
+        <div class="aa-line"><span>Тяга сейчас</span><span class="aa-v" data-nowforce></span></div>
+      </div>
+    </div>
+    <div class="aa-group">
+      <label class="aa-line" for="aa-height-at"><span>Момент манёвра</span><output class="tabular-nums aa-v" data-height-time></output></label>
+      <input id="aa-height-at" type="range" class="form-range" min="0" max="100" step="1" value="23">
+    </div>
+  </div>
+  <div class="aa-panel" role="tabpanel" id="aa-orbit-panel" aria-labelledby="aa-orbit-tab" hidden>
+  <div class="aa-head">
+    <h2>Облёт по дуге радиусом 1,2 м</h2>
+    <div class="text-small text-muted">Ячейка 64 см · Штиль · Идеальная отработка тяги</div>
+  </div>
+  <div class="viz-controls">
+    <label class="form-label">Манёвр
+      <select class="form-select" data-mode>
+        <option value="90">90° с остановкой</option>
+        <option value="180">180° с остановкой</option>
+        <option value="360" selected>Круг с остановкой</option>
+        <option value="rolling">Круг с ходу</option>
+      </select>
+    </label>
+    <label class="form-label">Четыре канала
+      <select class="form-select" data-drive>
+        <option value="rev">Реверс до 60%</option>
+        <option value="one">Без реверса</option>
+      </select>
+    </label>
+  </div>
+  <div class="aa-group">
+    <label class="aa-line" for="aa-quiet-cap"><span>Тяга одного канала при тихой работе</span><output class="tabular-nums aa-v" data-budget></output></label>
+    <input id="aa-quiet-cap" class="form-range" type="range" min="5" max="200" value="50" step="1">
+  </div>
+  <div class="aa-body">
+    <svg role="img" class="aa-view" aria-label="Вид сверху. Положение аппарата на дуге, направление скорости и суммарной тяги">
+      <defs>
+        <marker id="aa-head-v" orient="auto" markerUnits="userSpaceOnUse" refX="8" refY="5" markerWidth="10" markerHeight="10">
+          <path d="M1 1L8 5 1 9" fill="none" stroke="var(--path)" stroke-linejoin="round" stroke-width="2"/>
+        </marker>
+        <marker id="aa-head-f" orient="auto" markerUnits="userSpaceOnUse" refX="8" refY="5" markerWidth="10" markerHeight="10">
+          <path d="M1 1L8 5 1 9" fill="none" stroke="var(--force)" stroke-linejoin="round" stroke-width="2"/>
+        </marker>
+      </defs>
+      <g data-layer></g>
+    </svg>
+    <div class="aa-values tabular-nums" aria-live="polite" aria-atomic="true">
+      <div class="aa-line"><span>Время манёвра</span><span class="aa-v aa-time" data-duration></span></div>
+      <div class="aa-line"><span>Длина дуги</span><span class="aa-v" data-length></span></div>
+      <div class="aa-line"><span>Пик скорости</span><span class="aa-v" data-peak></span></div>
+      <hr>
+      <div class="aa-line"><span>Угол обхода</span><span class="aa-v" data-angle></span></div>
+      <div class="aa-line"><span><i class="aa-key" aria-hidden="true"></i>Скорость</span><span class="aa-v" data-speed></span></div>
+      <div class="aa-line"><span><i class="aa-key aa-other" aria-hidden="true"></i>Тяга в сумме</span><span class="aa-v" data-thrust></span></div>
+    </div>
+  </div>
+  <div class="aa-group">
+    <label class="aa-line" for="aa-at-time"><span>Момент манёвра</span><output class="tabular-nums aa-v" data-t></output></label>
+    <input id="aa-at-time" class="form-range" type="range" min="0" max="100" step="1" value="46">
+  </div>
+  <label class="form-check">
+    <input type="checkbox" class="form-check-input" data-reserve>
+    <span class="form-check-label">Оставить 30% тяги для коррекции</span>
+  </label>
+  </div>
+  <script>
+    (() => {
+      const root=document.getElementById("air-a-orbits")
+      const routes={"90":{"seconds":4,"peak":87.07422,"speed":0.73066,"force":0.185249,"heading":45,"samples":[[0.0,0.0,0.0,0.0],[0.0013,0.00198,-1e-06,0.024559],[0.0101,0.00792,-2.2e-05,0.049127],[0.0341,0.01783,-0.000109,0.073676],[0.0807,0.03168,-0.000346,0.098184],[0.1576,0.04946,-0.000843,0.122673],[0.2721,0.07113,-0.001744,0.147165],[0.4317,0.09668,-0.003225,0.171707],[0.6437,0.12557,-0.005326,0.18405],[0.9114,0.15478,-0.007876,0.183895],[1.2347,0.18371,-0.010924,0.183254],[1.6129,0.21226,-0.01444,0.182148],[2.0452,0.24031,-0.018384,0.180513],[2.5305,0.26776,-0.022708,0.178351],[3.0675,0.29451,-0.027354,0.17559],[3.6549,0.32044,-0.032258,0.172228],[4.2909,0.34547,-0.037352,0.168282],[4.9738,0.36952,-0.042594,0.164065],[5.7017,0.39256,-0.047933,0.159617],[6.4727,0.41459,-0.053321,0.154968],[7.2847,0.4356,-0.058712,0.150141],[8.1359,0.45557,-0.064066,0.14516],[9.0242,0.47452,-0.069344,0.140049],[9.9478,0.49246,-0.074514,0.134822],[10.9046,0.50941,-0.079547,0.12951],[11.8929,0.52539,-0.084418,0.12412],[12.9108,0.54042,-0.089108,0.11868],[13.9566,0.55455,-0.093599,0.113204],[15.0285,0.56779,-0.097881,0.107707],[16.1249,0.5802,-0.101943,0.102207],[17.2442,0.5918,-0.105778,0.096711],[18.3849,0.60262,-0.109385,0.091234],[19.5456,0.61272,-0.112759,0.085786],[20.7249,0.62212,-0.115903,0.080373],[21.9215,0.63087,-0.118819,0.075006],[23.1342,0.63901,-0.12151,0.06969],[24.3619,0.64655,-0.123981,0.064431],[25.6035,0.65356,-0.126236,0.05923],[26.858,0.66005,-0.128284,0.054095],[28.1244,0.66606,-0.130128,0.049026],[29.4019,0.67162,-0.131778,0.044025],[30.6896,0.67677,-0.133238,0.039094],[31.9867,0.68152,-0.134517,0.034235],[33.2926,0.68592,-0.135622,0.029446],[34.6065,0.68997,-0.136558,0.024728],[35.9279,0.69372,-0.137333,0.020081],[37.2561,0.69717,-0.137952,0.015505],[38.5907,0.70035,-0.138423,0.010998],[39.9311,0.70329,-0.13875,0.00656],[41.2769,0.70599,-0.138939,0.002191],[42.6277,0.70848,-0.138996,-0.002112],[43.983,0.71077,-0.138925,-0.006348],[45.3425,0.71288,-0.138731,-0.01052],[46.7059,0.71482,-0.138418,-0.014627],[48.0728,0.71661,-0.13799,-0.01867],[49.4431,0.71826,-0.137452,-0.022651],[50.8163,0.71977,-0.136806,-0.02657],[52.1923,0.72116,-0.136055,-0.030428],[53.5708,0.72243,-0.135204,-0.034225],[54.9517,0.72361,-0.134254,-0.037962],[56.3348,0.72469,-0.133209,-0.041639],[57.7198,0.72568,-0.132072,-0.045256],[59.1066,0.72659,-0.130844,-0.048815],[60.4951,0.72743,-0.129527,-0.052314],[61.8851,0.7282,-0.128125,-0.055753],[63.2766,0.72891,-0.12664,-0.059134],[64.6693,0.72956,-0.125072,-0.062455],[66.0633,0.73015,-0.123424,-0.065716],[67.4583,0.73066,-0.118865,-0.07008],[68.8526,0.72882,-0.094889,-0.080959],[70.2398,0.72322,-0.069095,-0.09],[71.6127,0.71382,-0.04161,-0.097101],[72.9639,0.70059,-0.012589,-0.102199],[74.2863,0.68349,0.017795,-0.105267],[75.5722,0.66249,0.049352,-0.106324],[76.8143,0.63757,0.081879,-0.105436],[78.0053,0.60942,0.100809,-0.099859],[79.1419,0.58074,0.111022,-0.092241],[80.2234,0.55177,0.120569,-0.0846],[81.2493,0.52254,0.129461,-0.077002],[82.2192,0.49305,0.137709,-0.069507],[83.1325,0.46332,0.145331,-0.062173],[83.9888,0.43336,0.152341,-0.055056],[84.7877,0.40319,0.158758,-0.048206],[85.5287,0.37281,0.164599,-0.041673],[86.2116,0.34224,0.169835,-0.035498],[86.8359,0.31153,0.174213,-0.029712],[87.4015,0.28075,0.177745,-0.024368],[87.9083,0.24996,0.180502,-0.019509],[88.3563,0.21921,0.182542,-0.01517],[88.7457,0.18855,0.183949,-0.011374],[89.0766,0.15802,0.184763,-0.008138],[89.3494,0.12765,0.185129,-0.005469],[89.5644,0.09794,0.172906,-0.003296],[89.7259,0.07185,0.148232,-0.001776],[89.8415,0.04984,0.123493,-0.000855],[89.9189,0.03187,0.098749,-0.00035],[89.9658,0.01792,0.074023,-0.000111],[89.9899,0.00796,0.049339,-2.2e-05],[89.9987,0.00199,0.024674,-1e-06],[90.0,0.0,0.0,0.0]]},"180":{"seconds":6,"peak":99.183491,"speed":0.922713,"force":0.220617,"heading":8.13010235415598,"samples":[[0.0,0.0,0.0,0.0],[0.0037,0.00383,-5e-06,0.031648],[0.0293,0.01532,-8.1e-05,0.063328],[0.0987,0.03446,-0.000409,0.094979],[0.2339,0.06118,-0.00129,0.12654],[0.4564,0.0954,-0.00314,0.158101],[0.7839,0.13317,-0.005826,0.157986],[1.219,0.17052,-0.009363,0.157634],[1.7604,0.20731,-0.01371,0.157035],[2.4062,0.24344,-0.018821,0.156265],[3.1545,0.27879,-0.024639,0.155276],[4.0027,0.31328,-0.031103,0.154018],[4.9485,0.34682,-0.038143,0.152452],[5.9889,0.37935,-0.045689,0.150567],[7.121,0.4108,-0.053663,0.1483],[8.3416,0.44113,-0.061984,0.145622],[9.6474,0.47029,-0.070572,0.142502],[11.035,0.49826,-0.079347,0.138921],[12.501,0.52501,-0.088228,0.134857],[14.0419,0.55055,-0.097137,0.130294],[15.6543,0.57487,-0.105998,0.125228],[17.3345,0.59798,-0.114738,0.119656],[19.0793,0.61989,-0.123288,0.113581],[20.8852,0.64063,-0.131582,0.107007],[22.7488,0.66022,-0.139563,0.099958],[24.6669,0.67869,-0.147176,0.092449],[26.6363,0.69608,-0.154369,0.0845],[28.6541,0.71243,-0.161103,0.076149],[30.7173,0.72777,-0.167339,0.06742],[32.823,0.74215,-0.173041,0.058344],[34.9686,0.75561,-0.178179,0.048955],[37.1515,0.76819,-0.182737,0.039299],[39.3692,0.77994,-0.18669,0.029404],[41.6195,0.7909,-0.190025,0.019311],[43.9,0.80112,-0.192735,0.009062],[46.2089,0.81063,-0.194813,-0.001305],[48.544,0.81948,-0.196255,-0.011754],[50.9036,0.82771,-0.197063,-0.022247],[53.2858,0.83535,-0.19724,-0.032745],[55.6892,0.84244,-0.196792,-0.043214],[58.1122,0.84902,-0.195726,-0.05362],[60.5533,0.85512,-0.194056,-0.063927],[63.0112,0.86077,-0.191791,-0.074105],[65.4848,0.86601,-0.188948,-0.084122],[67.9727,0.87085,-0.185542,-0.093949],[70.474,0.87533,-0.181588,-0.103558],[72.9877,0.87948,-0.177107,-0.112923],[75.5128,0.88331,-0.172117,-0.122017],[78.0484,0.88686,-0.166638,-0.130818],[80.5938,0.89013,-0.160692,-0.139303],[83.1483,0.89315,-0.154299,-0.147451],[85.711,0.89594,-0.147482,-0.155243],[88.2814,0.89852,-0.140264,-0.16266],[90.859,0.9009,-0.132668,-0.169686],[93.443,0.9031,-0.124717,-0.176304],[96.0332,0.90512,-0.116436,-0.182501],[98.6288,0.90699,-0.107848,-0.188263],[101.2297,0.90871,-0.098978,-0.193579],[103.8352,0.9103,-0.08985,-0.198437],[106.4452,0.91176,-0.080489,-0.202829],[109.0592,0.91311,-0.07092,-0.206747],[111.6768,0.91436,-0.061168,-0.210182],[114.2979,0.9155,-0.051258,-0.213129],[116.9222,0.91656,-0.041214,-0.215583],[119.5494,0.91753,-0.031061,-0.21754],[122.1792,0.91843,-0.020824,-0.218999],[124.8115,0.91926,-0.010511,-0.219943],[127.4461,0.92001,-0.000132,-0.220355],[130.0827,0.92068,0.010277,-0.220232],[132.7211,0.92127,0.02068,-0.219575],[135.3611,0.92177,0.031043,-0.218389],[138.0024,0.9222,0.041322,-0.216696],[140.6448,0.92256,0.051474,-0.214526],[143.2881,0.92266,0.062927,-0.209823],[145.9303,0.92171,0.075597,-0.201521],[148.5674,0.91892,0.08944,-0.188184],[151.1923,0.91295,0.10503,-0.166352],[153.793,0.90149,0.123005,-0.130282],[156.3487,0.88092,0.14211,-0.075155],[158.8293,0.84899,0.154462,-0.013496],[161.2029,0.80648,0.157565,0.045899],[163.4419,0.75541,0.151924,0.097307],[165.5257,0.69876,0.138793,0.134086],[167.4443,0.6409,0.120086,0.148837],[169.2002,0.58539,0.101467,0.154097],[170.801,0.53266,0.084807,0.157009],[172.2544,0.48241,0.07014,0.158947],[173.567,0.43429,0.057271,0.160157],[174.7445,0.38803,0.046032,0.160841],[175.7918,0.34335,0.036278,0.161145],[176.7131,0.30003,0.027884,0.16117],[177.5119,0.25787,0.020748,0.161023],[178.1915,0.21668,0.014781,0.160786],[178.7542,0.17628,0.009912,0.16049],[179.2021,0.13652,0.006083,0.160273],[179.5368,0.09722,0.003248,0.160205],[179.7631,0.06209,0.001326,0.12812],[179.9001,0.03488,0.000419,0.096015],[179.9704,0.0155,8.3e-05,0.063998],[179.9963,0.00387,5e-06,0.032015],[180.0,0.0,0.0,0.0]]},"360":{"seconds":12,"peak":69.26844,"speed":0.772606,"force":0.154151,"heading":8.13010235415598,"samples":[[0.0,0.0,0.0,0.0],[0.0203,0.01064,-3.9e-05,0.043971],[0.1625,0.04255,-0.000624,0.088186],[0.5458,0.09293,-0.002836,0.110406],[1.2287,0.1453,-0.006727,0.110232],[2.2083,0.19637,-0.012193,0.109449],[3.4756,0.24568,-0.019067,0.108243],[5.0196,0.29289,-0.027139,0.106437],[6.8273,0.3377,-0.036184,0.104025],[8.8844,0.37991,-0.045948,0.10087],[11.1755,0.41936,-0.056156,0.096787],[13.6845,0.45598,-0.066551,0.091758],[16.3952,0.48974,-0.07689,0.085778],[19.2912,0.52069,-0.086922,0.078789],[22.3566,0.5489,-0.096447,0.070855],[25.5761,0.57449,-0.105266,0.062005],[28.935,0.59758,-0.113227,0.052326],[32.4194,0.61835,-0.120213,0.04194],[36.0166,0.63695,-0.126103,0.03092],[39.7145,0.65355,-0.130843,0.019417],[43.5022,0.66833,-0.134374,0.007538],[47.3698,0.68145,-0.136672,-0.004585],[51.3082,0.69306,-0.137732,-0.016828],[55.3091,0.70333,-0.137558,-0.029075],[59.3654,0.71238,-0.136188,-0.0412],[63.4704,0.72036,-0.13364,-0.053107],[67.6183,0.72737,-0.129973,-0.064687],[71.8038,0.73353,-0.125233,-0.075849],[76.0225,0.73894,-0.119484,-0.086508],[80.2702,0.74367,-0.112789,-0.096585],[84.5432,0.74782,-0.105221,-0.10601],[88.8386,0.75145,-0.096847,-0.11472],[93.1533,0.75462,-0.087745,-0.12266],[97.4851,0.7574,-0.077996,-0.12978],[101.8318,0.75982,-0.067674,-0.136039],[106.1914,0.76194,-0.05686,-0.141402],[110.5624,0.76378,-0.045635,-0.14584],[114.9433,0.76539,-0.034081,-0.14933],[119.3328,0.7668,-0.022279,-0.151858],[123.7298,0.76802,-0.010308,-0.153411],[128.1334,0.76908,0.001796,-0.153945],[132.5425,0.76995,0.013956,-0.153425],[136.956,0.77063,0.026038,-0.15187],[141.3729,0.77113,0.037898,-0.149369],[145.7922,0.77151,0.049472,-0.145958],[150.2135,0.77179,0.060705,-0.141665],[154.6361,0.77199,0.071541,-0.136521],[159.0598,0.77215,0.081925,-0.130561],[163.4842,0.77227,0.091801,-0.123821],[167.9093,0.77235,0.101114,-0.116344],[172.3347,0.77242,0.109813,-0.108174],[176.7605,0.77247,0.11785,-0.099361],[181.1865,0.7725,0.125177,-0.089957],[185.6127,0.77253,0.131754,-0.080017],[190.039,0.77255,0.137541,-0.069602],[194.4654,0.77256,0.142506,-0.058773],[198.8919,0.77257,0.146619,-0.047594],[203.3184,0.77258,0.149856,-0.036132],[207.745,0.77259,0.152199,-0.024455],[212.1716,0.77259,0.153632,-0.012633],[216.5983,0.7726,0.154149,-0.000736],[221.0249,0.7726,0.153746,0.011165],[225.4516,0.7726,0.152426,0.023],[229.8783,0.7726,0.150196,0.034696],[234.305,0.7726,0.14707,0.046186],[238.7316,0.7726,0.143066,0.0574],[243.1583,0.7726,0.138209,0.068271],[247.585,0.7726,0.132527,0.078735],[252.0117,0.7726,0.126054,0.088729],[256.4384,0.7726,0.11883,0.098194],[260.8651,0.77261,0.110896,0.107073],[265.2918,0.77261,0.102301,0.115313],[269.7185,0.77261,0.093096,0.122865],[274.1452,0.77261,0.083335,0.129684],[278.5719,0.77261,0.073077,0.135729],[282.9986,0.77261,0.062382,0.140965],[287.4253,0.77261,0.051316,0.145359],[291.8521,0.77261,0.039944,0.148886],[296.2788,0.77261,0.028333,0.151525],[300.7055,0.77261,0.016553,0.15326],[305.1322,0.77261,0.004675,0.15408],[309.5589,0.77261,-0.007232,0.153982],[313.9856,0.77261,-0.019095,0.152964],[318.4123,0.77261,-0.030845,0.151034],[322.8389,0.77253,-0.043039,0.147332],[327.2613,0.77065,-0.057652,0.137208],[331.6598,0.76331,-0.075082,0.114363],[335.9832,0.74266,-0.095918,0.064697],[340.1182,0.69571,-0.111669,-0.014753],[343.9064,0.62338,-0.10664,-0.080005],[347.2426,0.54141,-0.085565,-0.103671],[350.1219,0.46476,-0.064222,-0.108677],[352.5802,0.39425,-0.046844,-0.111046],[354.6488,0.32856,-0.032908,-0.11218],[356.3524,0.26665,-0.021887,-0.112441],[357.71,0.20764,-0.013406,-0.112308],[358.7359,0.15079,-0.00717,-0.11197],[359.4408,0.09545,-0.002974,-0.111906],[359.8336,0.04356,-0.000652,-0.089691],[359.9792,0.01089,-4.1e-05,-0.044975],[360.0,0.0,0.0,0.0]]},"rolling":{"seconds":8,"peak":102.352881,"speed":0.942478,"force":0.22939,"heading":8.13010235415598,"samples":[[0.0,0.94248,-0.183512,0.137634],[3.6,0.94248,-0.191792,0.125839],[7.2,0.94248,-0.199315,0.113548],[10.8,0.94248,-0.206051,0.100809],[14.4,0.94248,-0.211974,0.087672],[18.0,0.94248,-0.217061,0.074189],[21.6,0.94248,-0.221291,0.060413],[25.2,0.94248,-0.224648,0.046399],[28.8,0.94248,-0.227118,0.032202],[32.4,0.94248,-0.228692,0.017878],[36.0,0.94248,-0.229363,0.003483],[39.6,0.94248,-0.229129,-0.010926],[43.2,0.94248,-0.227991,-0.025292],[46.8,0.94248,-0.225953,-0.039557],[50.4,0.94248,-0.223023,-0.053667],[54.0,0.94248,-0.219214,-0.067565],[57.6,0.94248,-0.214539,-0.081196],[61.2,0.94248,-0.209017,-0.094507],[64.8,0.94248,-0.20267,-0.107445],[68.4,0.94248,-0.195524,-0.119958],[72.0,0.94248,-0.187606,-0.131999],[75.6,0.94248,-0.178947,-0.143518],[79.2,0.94248,-0.169583,-0.154471],[82.8,0.94248,-0.159549,-0.164815],[86.4,0.94248,-0.148885,-0.174507],[90.0,0.94248,-0.137634,-0.183512],[93.6,0.94248,-0.125839,-0.191792],[97.2,0.94248,-0.113548,-0.199315],[100.8,0.94248,-0.100809,-0.206051],[104.4,0.94248,-0.087672,-0.211974],[108.0,0.94248,-0.074189,-0.217061],[111.6,0.94248,-0.060413,-0.221291],[115.2,0.94248,-0.046399,-0.224648],[118.8,0.94248,-0.032202,-0.227118],[122.4,0.94248,-0.017878,-0.228692],[126.0,0.94248,-0.003483,-0.229363],[129.6,0.94248,0.010926,-0.229129],[133.2,0.94248,0.025292,-0.227991],[136.8,0.94248,0.039557,-0.225953],[140.4,0.94248,0.053667,-0.223023],[144.0,0.94248,0.067565,-0.219214],[147.6,0.94248,0.081196,-0.214539],[151.2,0.94248,0.094507,-0.209017],[154.8,0.94248,0.107445,-0.20267],[158.4,0.94248,0.119958,-0.195524],[162.0,0.94248,0.131999,-0.187606],[165.6,0.94248,0.143518,-0.178947],[169.2,0.94248,0.154471,-0.169583],[172.8,0.94248,0.164815,-0.159549],[176.4,0.94248,0.174507,-0.148885],[180.0,0.94248,0.183512,-0.137634],[183.6,0.94248,0.191792,-0.125839],[187.2,0.94248,0.199315,-0.113548],[190.8,0.94248,0.206051,-0.100809],[194.4,0.94248,0.211974,-0.087672],[198.0,0.94248,0.217061,-0.074189],[201.6,0.94248,0.221291,-0.060413],[205.2,0.94248,0.224648,-0.046399],[208.8,0.94248,0.227118,-0.032202],[212.4,0.94248,0.228692,-0.017878],[216.0,0.94248,0.229363,-0.003483],[219.6,0.94248,0.229129,0.010926],[223.2,0.94248,0.227991,0.025292],[226.8,0.94248,0.225953,0.039557],[230.4,0.94248,0.223023,0.053667],[234.0,0.94248,0.219214,0.067565],[237.6,0.94248,0.214539,0.081196],[241.2,0.94248,0.209017,0.094507],[244.8,0.94248,0.20267,0.107445],[248.4,0.94248,0.195524,0.119958],[252.0,0.94248,0.187606,0.131999],[255.6,0.94248,0.178947,0.143518],[259.2,0.94248,0.169583,0.154471],[262.8,0.94248,0.159549,0.164815],[266.4,0.94248,0.148885,0.174507],[270.0,0.94248,0.137634,0.183512],[273.6,0.94248,0.125839,0.191792],[277.2,0.94248,0.113548,0.199315],[280.8,0.94248,0.100809,0.206051],[284.4,0.94248,0.087672,0.211974],[288.0,0.94248,0.074189,0.217061],[291.6,0.94248,0.060413,0.221291],[295.2,0.94248,0.046399,0.224648],[298.8,0.94248,0.032202,0.227118],[302.4,0.94248,0.017878,0.228692],[306.0,0.94248,0.003483,0.229363],[309.6,0.94248,-0.010926,0.229129],[313.2,0.94248,-0.025292,0.227991],[316.8,0.94248,-0.039557,0.225953],[320.4,0.94248,-0.053667,0.223023],[324.0,0.94248,-0.067565,0.219214],[327.6,0.94248,-0.081196,0.214539],[331.2,0.94248,-0.094507,0.209017],[334.8,0.94248,-0.107445,0.20267],[338.4,0.94248,-0.119958,0.195524],[342.0,0.94248,-0.131999,0.187606],[345.6,0.94248,-0.143518,0.178947],[349.2,0.94248,-0.154471,0.169583],[352.8,0.94248,-0.164815,0.159549],[356.4,0.94248,-0.174507,0.148885],[360.0,0.94248,-0.183512,0.137634]]}}
+      const query=s=>root.querySelector(s)
+      const get=key=>query("[data-"+key+"]")
+      const set=(key,text)=>{get(key).textContent=text}
+      const fmt=(n,d=1)=>n.toFixed(d).replace(".",",")
+      const budget=query("#aa-quiet-cap"), time=query("#aa-at-time")
+      const svg=query(".aa-view"), layer=get("layer")
+      const room=get("room"), section=query(".aa-room")
+      const ceiling=query("#aa-room-height"), goal=query("#aa-room-goal"), at=query("#aa-height-at")
+      const rad=a=>a*Math.PI/180
+      const shape=(what,attr,parent=layer)=>{
+        const el=document.createElementNS("http://www.w3.org/2000/svg",what)
+        for(const [k,v] of Object.entries(attr))el.setAttribute(k,v)
+        parent.appendChild(el)
+        return el
+      }
+      function draw(record,i) {
+        const w=svg.clientWidth,h=svg.clientHeight
+        if(!w||!h)return
+        svg.setAttribute("viewBox",[0,0,w,h].join(" "))
+        layer.replaceChildren()
+        const x=w/2,y=h/2,r=Math.min(w,h)*.329
+        const pos=a=>[x+r*Math.cos(rad(a)),y-r*Math.sin(rad(a))]
+        const path=(a,color,width)=>{
+          const n=Math.max(1,Math.ceil(a/2))
+          shape("polyline",{points:Array.from({length:n+1},(_,j)=>pos(a*j/n).join(",")).join(" "),stroke:color,fill:"none","stroke-width":width,"stroke-linecap":"round"})
+        }
+        const [angle,speed,fx,fy]=record.samples[i]
+        const [px,py]=pos(angle)
+        shape("circle",{cx:x,cy:y,r,fill:"none",stroke:"var(--edge)","stroke-dasharray":"2 5"})
+        path(record.samples[100][0],"var(--soft)",5)
+        path(angle,"var(--path)",2.6)
+        shape("line",{x1:x,y1:y,x2:px,y2:py,stroke:"var(--edge)","stroke-dasharray":"4 4"})
+        shape("circle",{cx:x,cy:y,r:4,fill:"var(--foreground)"})
+        for(const j of [0,100]){
+          const [sx,sy]=pos(record.samples[j][0])
+          shape("circle",{cx:sx,cy:sy,r:4,fill:"var(--background)",stroke:"var(--path)","stroke-width":1.8})
+        }
+        const craft=shape("g",{transform:"translate("+px+" "+py+") rotate("+(-angle-record.heading)+")"})
+        const scale=r/1.2
+        shape("circle",{cx:0,cy:0,r:.32*scale,fill:"var(--orb)",stroke:"var(--path)","stroke-width":1.2},craft)
+        for(const a of [0,90,180,270]){
+          shape("rect",{x:.325*scale,y:-.06*scale,width:.14*scale,height:.12*scale,rx:1.6,fill:"var(--foreground)",transform:"rotate("+a+")"},craft)
+        }
+        const arrow=(dx,dy,id,color,pattern)=>{
+          const len=Math.hypot(dx,dy)
+          if(len<.015)return
+          const size=Math.min(.59*r,Math.min(w,h)/2-r-6)*len
+          shape("line",{x1:px,y1:py,x2:px+size*dx/len,y2:py-size*dy/len,stroke:color,"stroke-width":2.4,"stroke-dasharray":pattern,"marker-end":"url(#aa-head-"+id+")"})
+        }
+        arrow(-Math.sin(rad(angle))*speed/record.speed,Math.cos(rad(angle))*speed/record.speed,"v","var(--path)","none")
+        arrow(fx/record.force,fy/record.force,"f","var(--force)","5 3")
+        shape("circle",{cx:px,cy:py,r:2.6,fill:"var(--foreground)"})
+      }
+      function side(){
+        const H=ceiling.valueAsNumber/100
+        goal.max=ceiling.valueAsNumber-67
+        const target=Math.min(goal.valueAsNumber/100,H-.67)
+        const height=target-1.20, f=at.valueAsNumber/100
+        const position=1.20+height*f*f*f*(10+f*(-15+6*f))
+        function vertical(u){
+          const v=height*30*u*u*(1-u)*(1-u)/4
+          const a=height*60*u*(1-u)*(1-2*u)/16
+          return 1000*(.2479149758466773*a+.1549468599041733*v*Math.abs(v))
+        }
+        const force=vertical(f)
+        let peak=0
+        for(let i=0;i<=1200;i++)peak=Math.max(peak,Math.abs(vertical(i/1200)))
+        set("goal",fmt(target,2)+" м")
+        set("ceiling",fmt(H,2)+" м")
+        set("max-z",fmt(H-.67,2)+" м")
+        set("lift-peak",fmt(peak)+" мН")
+        set("each",fmt(peak/2)+" мН")
+        set("position",fmt(position,2)+" м")
+        set("phase",height===0?"Зависание":f===0?"Старт":f===1?"Остановка":f>.5?"Торможение":height>0?"Подъём":"Снижение")
+        set("nowforce",fmt(Math.abs(force))+" мН"+(Math.abs(force)<.05?"":force>0?" ↑":" ↓"))
+        set("height-time",fmt(f*4,2)+" из 4 с")
+        for(const [el,id] of [[goal,"goal"],[ceiling,"ceiling"],[at,"height-time"]])el.setAttribute("aria-valuetext",get(id).textContent)
+        const w=section.clientWidth,h=section.clientHeight
+        if(!w||!h)return
+        room.replaceChildren()
+        section.setAttribute("viewBox",[0,0,w,h].join(" "))
+        const unit=(h-24)/H,X=w*.49,Y=v=>h-12-v*unit
+        const add=(name,attr)=>shape(name,attr,room)
+        const rule=(x1,y1,x2,y2,stroke,width=1,dash="none")=>add("line",{x1,y1,x2,y2,stroke,"stroke-width":width,"stroke-dasharray":dash})
+        const text=(x,y,t,align="start")=>{
+          const l=add("text",{x,y,"font-size":12,"text-anchor":align,fill:"var(--foreground)"})
+          l.textContent=t
+        }
+        for(const v of [0,H]){
+          const y=Y(v)
+          add("rect",{x:5,y:v?y:y-.20*unit,width:w-10,height:.20*unit,fill:"var(--soft)"})
+          rule(5,y,w-5,y,"var(--edge)",2)
+        }
+        text(12,30,"Потолок")
+        text(12,h-20,"Пол")
+        rule(10,Y(target),w-10,Y(target),"var(--path)",1.4,"5 4")
+        text(w-11,Y(target)-6,"Цель","end")
+        const y=Y(position)
+        add("circle",{cx:X,cy:y,r:unit*.47,fill:"var(--background)",stroke:"var(--edge)","stroke-dasharray":"3 3"})
+        add("circle",{cx:X,cy:y,r:unit*.32,fill:"var(--orb)",stroke:"var(--path)","stroke-width":1.5})
+        const tilt=peak?Math.asin(.5*force/peak)*180/Math.PI:0
+        for(const dir of [-1,1]){
+          add("rect",{x:-.062*unit,y:-.069*unit,width:.124*unit,height:.138*unit,rx:2,fill:"var(--foreground)",transform:"translate("+(X+dir*.388*unit)+" "+y+") rotate("+(dir*tilt)+")"})
+        }
+        rule(10,y,X,y,"var(--edge)")
+        text(12,y-6,fmt(position,2)+" м")
+        add("circle",{cx:X,cy:y,r:3,fill:"var(--foreground)"})
+        if(Math.abs(force)>.05){
+          const d=-Math.sign(force),end=y+d*unit*(.12+.44*Math.abs(force)/peak)
+          rule(X,y+4*d,X,end,"var(--force)",2.6)
+          add("path",{d:"M"+(X-5)+" "+(end-7*d)+"L"+X+" "+end+"L"+(X+5)+" "+(end-7*d),stroke:"var(--force)",fill:"none","stroke-width":2,"stroke-linejoin":"round"})
+        }
+      }
+      function render(){
+        side()
+        const rec=routes[get("mode").value],i=time.valueAsNumber
+        const [a,v,fx,fy]=rec.samples[i]
+        const allowed=budget.valueAsNumber*(get("reserve").checked ? .7 : 1)
+        const k=Math.sqrt(rec.peak*(get("drive").value==="rev"?1:1.6)/allowed)
+        const sec=k*rec.seconds
+        set("budget",budget.value+" мН")
+        set("duration",fmt(sec)+" с")
+        set("length",fmt(rad(rec.samples[100][0])*1.2,2)+" м")
+        set("peak",fmt(rec.speed/k,2)+" м/с")
+        set("angle",fmt(a,0)+"°")
+        set("speed",fmt(v/k,2)+" м/с")
+        set("thrust",fmt(1000*Math.hypot(fx,fy)/(k*k),1)+" мН")
+        set("t",fmt(sec*i/100,2)+" с")
+        budget.setAttribute("aria-valuetext",get("budget").textContent)
+        time.setAttribute("aria-valuetext",get("t").textContent)
+        draw(rec,i)
+      }
+      function restore(snapshot){
+        const s=snapshot?.modelContent
+        const cl=s?.ceilingCm
+        ceiling.value=Number.isInteger(cl)&&cl>=220&&cl<=340&&cl%5===0?cl:260
+        goal.max=ceiling.valueAsNumber-67
+        goal.value=Number.isInteger(s?.targetCm)&&s.targetCm>=67&&s.targetCm<=273?s.targetCm:170
+        const step=snapshot?.privateContent?.altitudeProgress
+        at.value=Number.isInteger(step)&&step>=0&&step<=100?step:23
+        const tab=query(snapshot?.privateContent?.tab==="orbit"?"#aa-orbit-tab":"#aa-height-tab")
+        if(tab.getAttribute("aria-selected")!=="true"){
+          restoring=true
+          tab.click()
+          restoring=false
+        }
+        get("mode").value=["90","180","360","rolling"].includes(s?.mode)?s.mode:"360"
+        get("drive").value=s?.drive==="one"?"one":"rev"
+        get("reserve").checked=s?.reserve===true
+        budget.value=Number.isInteger(s?.moduleMN)&&s.moduleMN>=5&&s.moduleMN<=200?s.moduleMN:50
+        const p=snapshot?.privateContent?.progress
+        time.value=Number.isInteger(p)&&p>=0&&p<=100?p:46
+        render()
+      }
+      let restoring=false
+      restore(window.openai?.widgetState)
+      window.addEventListener("openai:set_globals",e=>{
+        const g=e.detail?.globals
+        if(g&&"widgetState" in g)restore(g.widgetState)
+      })
+      root.addEventListener("input",render)
+      const save=()=>{
+        if(restoring)return
+        render()
+        window.openai?.setWidgetState?.({modelContent:{mode:get("mode").value,drive:get("drive").value,moduleMN:budget.valueAsNumber,reserve:get("reserve").checked,ceilingCm:ceiling.valueAsNumber,targetCm:goal.valueAsNumber},privateContent:{tab:query("#aa-orbit-tab").getAttribute("aria-selected")==="true"?"orbit":"height",progress:time.valueAsNumber,altitudeProgress:at.valueAsNumber}}).catch(()=>{})
+      }
+      root.addEventListener("change",save)
+      for(const tab of root.querySelectorAll('[role="tab"]'))tab.addEventListener("click",()=>{if(!restoring)queueMicrotask(save)})
+      new ResizeObserver(render).observe(svg)
+      new ResizeObserver(render).observe(section)
+    })()
+  </script>
+</div>

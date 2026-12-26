@@ -1,0 +1,156 @@
+{
+  "stencils": {
+    "G4P": {
+      "windows": 2,
+      "dxf_max_mm": 7.105427357601002e-15,
+      "svg_max_mm": 1.4210854715202004e-14,
+      "pdf_max_mm": 1.8352932407594835e-05
+    },
+    "G4M": {
+      "windows": 2,
+      "dxf_max_mm": 7.105427357601002e-15,
+      "svg_max_mm": 7.105427357601002e-15,
+      "pdf_max_mm": 1.9158257373419474e-05
+    },
+    "G4N": {
+      "windows": 4,
+      "dxf_max_mm": 7.105427357601002e-15,
+      "svg_max_mm": 1.4210854715202004e-14,
+      "pdf_max_mm": 1.9158257373419474e-05
+    },
+    "G5P": {
+      "windows": 3,
+      "dxf_max_mm": 7.105427357601002e-15,
+      "svg_max_mm": 3.480451269410878e-07,
+      "pdf_max_mm": 1.8352932407594835e-05
+    },
+    "G5M": {
+      "windows": 2,
+      "dxf_max_mm": 7.105427357601002e-15,
+      "svg_max_mm": 3.480451269410878e-07,
+      "pdf_max_mm": 2.138887084157659e-05
+    },
+    "G5N": {
+      "windows": 5,
+      "dxf_max_mm": 7.105427357601002e-15,
+      "svg_max_mm": 3.480451269410878e-07,
+      "pdf_max_mm": 2.138887084157659e-05
+    },
+    "G8P": {
+      "windows": 4,
+      "dxf_max_mm": 1.4210854715202004e-14,
+      "svg_max_mm": 1.4210854715202004e-14,
+      "pdf_max_mm": 2.3905436222548815e-05
+    },
+    "G8M": {
+      "windows": 4,
+      "dxf_max_mm": 1.4210854715202004e-14,
+      "svg_max_mm": 1.4210854715202004e-14,
+      "pdf_max_mm": 1.8352932407594835e-05
+    },
+    "G8N": {
+      "windows": 8,
+      "dxf_max_mm": 1.4210854715202004e-14,
+      "svg_max_mm": 1.4210854715202004e-14,
+      "pdf_max_mm": 2.3905436222548815e-05
+    }
+  },
+  "mesh": {
+    "T3": {
+      "planes": 31,
+      "profiles": 310,
+      "divider_lines": 93,
+      "max_error_um": 1.692180572119284
+    },
+    "Q4": {
+      "planes": 31,
+      "profiles": 620,
+      "divider_lines": 279,
+      "max_error_um": 1.693608794774093
+    },
+    "S4": {
+      "planes": 31,
+      "profiles": 620,
+      "divider_lines": 279,
+      "max_error_um": 0.0007629394573882564
+    },
+    "Q4U": {
+      "planes": 31,
+      "profiles": 620,
+      "divider_lines": 279,
+      "max_error_um": 1.693608794774093
+    },
+    "S0": {
+      "planes": 31,
+      "profiles": 155,
+      "divider_lines": 0,
+      "max_error_um": 0.0007629394573882564
+    },
+    "Q5": {
+      "planes": 31,
+      "profiles": 775,
+      "divider_lines": 372,
+      "max_error_um": 1.693608794774093
+    },
+    "Q8": {
+      "planes": 31,
+      "profiles": 1240,
+      "divider_lines": 651,
+      "max_error_um": 1.693608794774093
+    }
+  },
+  "slicer": {
+    "stations": 28000,
+    "divider_tests": 4200
+  },
+  "assembly": {
+    "Q4-G4P": {
+      "parts": 51,
+      "pairs": 1275,
+      "exact_brep_pairs": 146,
+      "overlap_gt_1e-4_mm3": 0
+    },
+    "Q4-G4M": {
+      "parts": 51,
+      "pairs": 1275,
+      "exact_brep_pairs": 146,
+      "overlap_gt_1e-4_mm3": 0
+    },
+    "Q4-G4N": {
+      "parts": 51,
+      "pairs": 1275,
+      "exact_brep_pairs": 146,
+      "overlap_gt_1e-4_mm3": 0
+    },
+    "Q4U-G1": {
+      "parts": 51,
+      "pairs": 1275,
+      "exact_brep_pairs": 146,
+      "overlap_gt_1e-4_mm3": 0
+    },
+    "S4-G4P": {
+      "parts": 51,
+      "pairs": 1275,
+      "exact_brep_pairs": 146,
+      "overlap_gt_1e-4_mm3": 0
+    },
+    "S0-G1": {
+      "parts": 51,
+      "pairs": 1275,
+      "exact_brep_pairs": 146,
+      "overlap_gt_1e-4_mm3": 0
+    },
+    "Q5-G5N": {
+      "parts": 51,
+      "pairs": 1275,
+      "exact_brep_pairs": 146,
+      "overlap_gt_1e-4_mm3": 0
+    },
+    "Q8-G8N": {
+      "parts": 51,
+      "pairs": 1275,
+      "exact_brep_pairs": 146,
+      "overlap_gt_1e-4_mm3": 0
+    }
+  }
+}

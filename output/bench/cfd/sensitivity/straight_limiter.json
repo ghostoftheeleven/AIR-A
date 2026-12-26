@@ -1,0 +1,23 @@
+{
+  "case": "straight_limiter",
+  "shape": "straight",
+  "gap": 7.0,
+  "rise": 9.2,
+  "length": 40.0,
+  "model": "transient",
+  "speed": 1.5,
+  "scheme": "limitedLinearV",
+  "n": 28,
+  "nx": 144,
+  "complete": true,
+  "Re": 1390.728476821192,
+  "loss": 0.5844559758318335,
+  "sd": 0.0011352884240160431,
+  "k": 0.4314458766402687,
+  "samples": 121,
+  "drift": 0.00031328123698726174,
+  "balance": 7.333353113953332e-11,
+  "backflow": -0.0,
+  "peak": 1.9310108032331466,
+  "t": 0.32
+}

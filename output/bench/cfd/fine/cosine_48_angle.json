@@ -1,0 +1,21 @@
+{
+  "group": "fine",
+  "case": "cosine_48",
+  "kind": "cosine",
+  "n": 48,
+  "gap": 7.0,
+  "length": 40.0,
+  "rise": 9.2,
+  "speed": 1.5,
+  "plenum": 55.0,
+  "samples": 121,
+  "mean_edge_deg": -23.716390396317102,
+  "edge_momentum_deg": -23.68377816524107,
+  "outlet_momentum_deg": -31.68081409052467,
+  "outlet_mx": 1.7210654175707937e-05,
+  "outlet_mz": -1.0621556884672692e-05,
+  "eff_u": 1.3612413115991757,
+  "eff_w": -0.8400902067583599,
+  "drift_deg": 0.1562740650491392,
+  "std_deg": 10.537418329022126
+}

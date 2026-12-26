@@ -1,0 +1,23 @@
+{
+  "origin": "bench",
+  "specimen": null,
+  "record": null,
+  "clockwise_convention": null,
+  "calibration_id": null,
+  "dynamic_calibration": false,
+  "first_sign": null,
+  "final_sign": null,
+  "signed_validation": false,
+  "command_s": null,
+  "r_sensor_from_B_m": null,
+  "transform": null,
+  "force_bound_mN": null,
+  "torque_bound_mNm": null,
+  "position_bound_mm": null,
+  "rpm_bound": null,
+  "timing_bound_ms": null,
+  "max_gap_ms": 5,
+  "torque_band_mNm": null,
+  "dwell_s": 0.2,
+  "relative_band": 0.1
+}

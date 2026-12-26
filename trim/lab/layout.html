@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>AIR-A · H1 · Удержание высоты</title>
+<style><!--SCREEN--></style>
+</head>
+<body>
+<div class="sheet">
+  <header>
+    <div class="brand">
+      <svg width="37" height="37" viewBox="0 0 42 42" aria-hidden="true">
+        <path d="M21 1 32 12 21 9 10 12Z M21 41 32 30 21 33 10 30Z" fill="#08786a"/>
+        <path d="M1 21 12 10 9 21 12 32Z M41 21 30 10 33 21 30 32Z" fill="#1d3345"/>
+        <path d="M21 12 30 21 21 30 12 21Z" stroke="#1d3345" stroke-width="1.7" fill="none"/>
+        <circle cx="21" cy="21" r="3" fill="#08786a"/>
+      </svg>
+      <span>AIR-A</span><span class="code">H1</span>
+    </div>
+    <span class="phase">Смесь с 95% гелия · 226 л · 20 °C</span>
+    <button id="export" class="minor" type="button" aria-label="Скачать результаты текущего расчёта в CSV">
+      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>
+      <span>Скачать CSV</span>
+    </button>
+  </header>
+  <main>
+    <section class="intro">
+      <h1>Удержание высоты</h1>
+      <p>Модель на пять минут. Сравните свободный дрейф с короткими включениями тяги.</p>
+    </section>
+    <nav id="samples" aria-label="Условия опыта"></nav>
+    <div class="stage">
+      <section class="inputs panel" aria-labelledby="heading-inputs">
+        <div class="input-head"><h2 id="heading-inputs">Параметры</h2><button class="link" id="reset" type="button">Сбросить</button></div>
+        <div id="primary"></div>
+        <label class="choose" for="shape">Оболочка и инерция</label>
+        <select id="shape">
+          <option value="1.215473154">Щели · 1,215 кг</option>
+          <option value="0.7395825782">Окна 16% · 0,740 кг</option>
+        </select>
+        <label class="check"><input id="stress" type="checkbox"><span>Толчки и сбои дальномера</span></label>
+        <details class="fine">
+          <summary>Привод и датчики</summary>
+          <div id="extra"></div>
+        </details>
+        <p class="hint">Инерция учитывает увлекаемый воздух. В обоих вариантах одинаковое условное сопротивление.</p>
+      </section>
+      <section class="right">
+        <div class="readouts panel" aria-live="polite">
+          <div><span>Пик отклонения</span><strong id="peak">—</strong></div>
+          <div><span>Без коррекции до 10 см</span><strong id="free">—</strong></div>
+          <div><span>Число запусков</span><strong id="starts">—</strong></div>
+          <div><span>Медиана пауз¹</span><strong id="gaps">—</strong></div>
+        </div>
+        <section class="graphs panel" aria-labelledby="chart-heading">
+          <div class="plot-head">
+            <h2 id="chart-heading">Отклонение от цели, см</h2>
+            <div class="zoom" id="range" role="group" aria-label="Показать интервал с начала">
+              <button type="button" data-sec="30" aria-pressed="false">30 с</button>
+              <button type="button" data-sec="120" aria-pressed="false">2 мин</button>
+              <button type="button" data-sec="300" aria-pressed="true">5 мин</button>
+            </div>
+          </div>
+          <div class="key">
+            <span class="keyline">С коррекцией</span>
+            <label class="check"><input type="checkbox" id="ghost" checked><span class="dash">Без тяги</span></label>
+            <span class="target">Допуск ±10 см</span>
+          </div>
+          <div id="plots" tabindex="0" role="group" aria-label="Графики высоты и вертикальной тяги. Стрелки вправо и влево перемещают курсор на одну секунду.">
+            <svg id="position" role="img" aria-label="Изменение высоты относительно начальной отметки"></svg>
+            <div class="plot-head second"><h2>Вертикальная тяга, мН</h2><span id="usage"></span></div>
+            <svg id="effort" role="img" aria-label="Реакция привода с учётом задержки и выбега"></svg>
+          </div>
+          <div id="probe"><span>Время</span><b id="pt">—</b><span>Высота</span><b id="pz">—</b><span>Тяга</span><b id="pf">—</b><span>ΔT газа</span><b id="pk">—</b></div>
+          <p id="verdict" role="status"></p>
+        </section>
+      </section>
+    </div>
+    <footer>
+      <p><b>¹ Пауза</b> — интервал, когда модуль расчётной тяги не превышает 5% заданной. Включены первый и последний интервалы. Длительность пауз не определяет слышимость моторов.</p>
+      <details>
+        <summary>Допущения и границы расчёта</summary>
+        <div class="columns">
+          <div>
+            <h3>Одна ось</h3>
+            <p>Старт из покоя. Гелиевая смесь свободно расширяется. Положительный баланс поднимает Призрака. Поступление тепла означает мощность, которая дошла до газа. Вертикальный поток воздуха постоянен.</p>
+            <p>В модели нет наклона, препятствий, отражения струй и движения вбок. Серия прерывается при уходе более чем на 40 см. Штриховая линия свободного дрейфа заканчивается при выходе за шкалу графика или остановке расчёта.</p>
+          </div>
+          <div>
+            <h3>Контур высоты</h3>
+            <p>Дальномер опрашивается 10 раз в секунду. На каждом шаге контроллер заново оценивает скорость, внешнюю нагрузку и отклик. Одновременная общая тяга всех каналов задаётся по вертикали. Возможность такого управления предстоит проверить на стенде.</p>
+            <p>Последовательность помех одинакова при каждом пересчёте. «Толчки и сбои» добавляют по 4 секунды внешнего воздействия ±3 мН раз в минуту с 30-й секунды, секунду без данных в начале каждого толчка, смещение на 1 см после 150 с и разные силы вверх и вниз (+8% и −8%).</p>
+          </div>
+          <div>
+            <h3>Как читать результат</h3>
+            <p>Все показатели сверху рассчитаны за весь прогон. Кнопки интервала изменяют только вид графиков. Нажмите на график, чтобы прочитать точные значения. Пунктир и сплошная линия совпадают, пока коррекции не было.</p>
+            <p>В CSV записаны параметры и каждый такт обеих траекторий в СИ. Если расчёт прерван, дальнейшие ячейки этой траектории пусты. Обмен данными с оборудованием отсутствует.</p>
+          </div>
+        </div>
+      </details>
+      <div class="footline"><span>AIR-A &nbsp; / &nbsp; H1</span><span>Численная модель · 1 ось · 10 Гц</span></div>
+    </footer>
+  </main>
+  <noscript>Для расчёта нужен локальный JavaScript. Соединение с интернетом не требуется.</noscript>
+</div>
+<script><!--ENGINE--></script>
+<script><!--UI--></script>
+</body>
+</html>

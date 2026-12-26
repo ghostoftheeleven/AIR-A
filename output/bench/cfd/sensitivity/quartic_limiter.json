@@ -1,0 +1,23 @@
+{
+  "case": "quartic_limiter",
+  "shape": "quartic",
+  "gap": 7.0,
+  "rise": 9.2,
+  "length": 40.0,
+  "model": "transient",
+  "speed": 1.5,
+  "scheme": "limitedLinearV",
+  "n": 28,
+  "nx": 144,
+  "complete": true,
+  "Re": 1390.728476821192,
+  "loss": 1.1793425067581638,
+  "sd": 0.26193354275788394,
+  "k": 0.870591597533451,
+  "samples": 121,
+  "drift": -0.008661624135238855,
+  "balance": 2.647620091813512e-10,
+  "backflow": -0.0,
+  "peak": 2.9394823236430043,
+  "t": 0.32
+}

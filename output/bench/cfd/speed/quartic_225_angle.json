@@ -1,0 +1,21 @@
+{
+  "group": "speed",
+  "case": "quartic_225",
+  "kind": "quartic",
+  "n": 28,
+  "gap": 7.0,
+  "length": 40.0,
+  "rise": 9.2,
+  "speed": 2.25,
+  "plenum": 55.0,
+  "samples": 121,
+  "mean_edge_deg": -28.388980020457726,
+  "edge_momentum_deg": -28.285640890740986,
+  "outlet_momentum_deg": -36.39859390187779,
+  "outlet_mx": 3.888764190384375e-05,
+  "outlet_mz": -2.866896922611589e-05,
+  "eff_u": 2.050492062639639,
+  "eff_w": -1.5116754568859627,
+  "drift_deg": 1.0617270236937912,
+  "std_deg": 7.342660046874299
+}

@@ -1,0 +1,9 @@
+{
+  "synthetic": true,
+  "input_excess_g": 7.123,
+  "recovered_excess_g": 7.123791069724859,
+  "true_b_s": 0.05,
+  "true_k_m": 0.6,
+  "rms_position_without_bias_mm": 0.08400461567413119,
+  "error_g": 0.0007910697248592058
+}

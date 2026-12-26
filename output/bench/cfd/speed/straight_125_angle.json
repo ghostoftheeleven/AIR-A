@@ -1,0 +1,21 @@
+{
+  "group": "speed",
+  "case": "straight_125",
+  "kind": "straight",
+  "n": 28,
+  "gap": 7.0,
+  "length": 40.0,
+  "rise": 9.2,
+  "speed": 1.25,
+  "plenum": 55.0,
+  "samples": 121,
+  "mean_edge_deg": 1.4515793079125635e-08,
+  "edge_momentum_deg": 1.4515793119212363e-08,
+  "outlet_momentum_deg": -0.00013661504268289718,
+  "outlet_mx": 1.1892896857241507e-05,
+  "outlet_mz": -2.8357212792740572e-11,
+  "eff_u": 1.1287730740309918,
+  "eff_w": -2.691426541341167e-06,
+  "drift_deg": 0.0004410330414457359,
+  "std_deg": 0.012477714332842104
+}

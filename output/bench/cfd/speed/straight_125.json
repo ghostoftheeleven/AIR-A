@@ -1,0 +1,23 @@
+{
+  "case": "straight_125",
+  "shape": "straight",
+  "gap": 7.0,
+  "rise": 9.2,
+  "length": 40.0,
+  "model": "transient",
+  "speed": 1.25,
+  "scheme": "linearUpwind",
+  "n": 28,
+  "nx": 144,
+  "complete": true,
+  "Re": 1158.9403973509936,
+  "loss": 0.44250627230868367,
+  "sd": 2.631805275165135e-08,
+  "k": 0.470388225694449,
+  "samples": 121,
+  "drift": -8.878345281182476e-10,
+  "balance": 1.7142978814929772e-11,
+  "backflow": -0.0,
+  "peak": 1.629833293002785,
+  "t": 0.384
+}

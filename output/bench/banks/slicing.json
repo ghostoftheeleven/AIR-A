@@ -1,0 +1,152 @@
+{
+  "slicer": "PrusaSlicer-2.9.8+arch3 based on Slic3r (with GUI support)",
+  "variants": {
+    "T3": {
+      "bridge_tracks_mm": {
+        "39.4": 14.006371121743129
+      },
+      "audit": {
+        "layers": 200,
+        "expected_hits": 8,
+        "stations": 2000,
+        "contours_ok": 2000,
+        "peak_centreline_error_mm": 0.004253,
+        "min_gap_between_paths_mm": 7.44065,
+        "max_gap_between_paths_mm": 7.45,
+        "divider_tests": 200,
+        "divider_ok": 200,
+        "outliers": 0
+      },
+      "bad_lanes": [],
+      "bad_dividers": [],
+      "first_outliers": [],
+      "warnings": []
+    },
+    "Q4": {
+      "bridge_tracks_mm": {
+        "39.4": 25.929605666110678
+      },
+      "audit": {
+        "layers": 200,
+        "expected_hits": 18,
+        "stations": 4000,
+        "contours_ok": 4000,
+        "peak_centreline_error_mm": 0.004267,
+        "min_gap_between_paths_mm": 7.44062,
+        "max_gap_between_paths_mm": 7.45,
+        "divider_tests": 600,
+        "divider_ok": 600,
+        "outliers": 0
+      },
+      "bad_lanes": [],
+      "bad_dividers": [],
+      "first_outliers": [],
+      "warnings": []
+    },
+    "S4": {
+      "bridge_tracks_mm": {
+        "39.4": 25.051379043877002
+      },
+      "audit": {
+        "layers": 200,
+        "expected_hits": 18,
+        "stations": 4000,
+        "contours_ok": 4000,
+        "peak_centreline_error_mm": 0.0,
+        "min_gap_between_paths_mm": 7.45,
+        "max_gap_between_paths_mm": 7.45,
+        "divider_tests": 600,
+        "divider_ok": 600,
+        "outliers": 0
+      },
+      "bad_lanes": [],
+      "bad_dividers": [],
+      "first_outliers": [],
+      "warnings": []
+    },
+    "Q4U": {
+      "bridge_tracks_mm": {
+        "39.4": 25.952233083108666
+      },
+      "audit": {
+        "layers": 200,
+        "expected_hits": 18,
+        "stations": 4000,
+        "contours_ok": 4000,
+        "peak_centreline_error_mm": 0.007816,
+        "min_gap_between_paths_mm": 7.4378,
+        "max_gap_between_paths_mm": 7.45,
+        "divider_tests": 600,
+        "divider_ok": 600,
+        "outliers": 0
+      },
+      "bad_lanes": [],
+      "bad_dividers": [],
+      "first_outliers": [],
+      "warnings": []
+    },
+    "S0": {
+      "bridge_tracks_mm": {
+        "39.4": 25.051379043877002
+      },
+      "audit": {
+        "layers": 200,
+        "expected_hits": 18,
+        "stations": 1000,
+        "contours_ok": 1000,
+        "peak_centreline_error_mm": 0.0,
+        "min_gap_between_paths_mm": 7.45,
+        "max_gap_between_paths_mm": 7.45,
+        "divider_tests": 0,
+        "divider_ok": 0,
+        "outliers": 0
+      },
+      "bad_lanes": [],
+      "bad_dividers": [],
+      "first_outliers": [],
+      "warnings": []
+    },
+    "Q5": {
+      "bridge_tracks_mm": {
+        "39.4": 25.929605666110678
+      },
+      "audit": {
+        "layers": 200,
+        "expected_hits": 18,
+        "stations": 5000,
+        "contours_ok": 5000,
+        "peak_centreline_error_mm": 0.006278,
+        "min_gap_between_paths_mm": 7.43968,
+        "max_gap_between_paths_mm": 7.45,
+        "divider_tests": 800,
+        "divider_ok": 800,
+        "outliers": 0
+      },
+      "bad_lanes": [],
+      "bad_dividers": [],
+      "first_outliers": [],
+      "warnings": []
+    },
+    "Q8": {
+      "bridge_tracks_mm": {
+        "39.4": 18.72277335225739
+      },
+      "audit": {
+        "layers": 200,
+        "expected_hits": 18,
+        "stations": 8000,
+        "contours_ok": 8000,
+        "peak_centreline_error_mm": 0.006851,
+        "min_gap_between_paths_mm": 7.43877,
+        "max_gap_between_paths_mm": 7.45,
+        "divider_tests": 1400,
+        "divider_ok": 1400,
+        "outliers": 0
+      },
+      "bad_lanes": [],
+      "bad_dividers": [],
+      "first_outliers": [],
+      "warnings": []
+    }
+  }
+}

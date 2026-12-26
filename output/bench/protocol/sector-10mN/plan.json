@@ -1,0 +1,48 @@
+{
+  "test": "8821fa44ca",
+  "version": "1.0",
+  "mode": "sector",
+  "target_mN": 10.0,
+  "variants": [
+    "Q848",
+    "S848"
+  ],
+  "blocks": [
+    [
+      "S848",
+      "Q848",
+      "Q848",
+      "S848"
+    ],
+    [
+      "Q848",
+      "S848",
+      "S848",
+      "Q848"
+    ],
+    [
+      "S848",
+      "Q848",
+      "Q848",
+      "S848"
+    ]
+  ],
+  "design_room_dBA": 25.0,
+  "rise_dB": 1.0,
+  "channels": 4,
+  "other_dBA": null,
+  "limits": {
+    "force_band_pct": 5.0,
+    "mean_match_pct": 2.0,
+    "guard_match_pct": 5.0,
+    "room_match_dB": 0.3,
+    "power_drift_pct": 1.0,
+    "thrust_drift_pct": 2.0,
+    "on_drift_dB": 0.5,
+    "off_drift_dB": 0.3,
+    "cal_drift_dB": 0.3,
+    "room_tolerance_dB": 1.0,
+    "floor_margin_dB": 10.0,
+    "min_s": 120.0
+  }
+}

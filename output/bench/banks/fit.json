@@ -1,0 +1,50 @@
+{
+  "Q4-G4P": {
+    "parts": 51,
+    "pairs": 1275,
+    "exact_brep_pairs": 146,
+    "overlap_gt_1e-4_mm3": 0
+  },
+  "Q4-G4M": {
+    "parts": 51,
+    "pairs": 1275,
+    "exact_brep_pairs": 146,
+    "overlap_gt_1e-4_mm3": 0
+  },
+  "Q4-G4N": {
+    "parts": 51,
+    "pairs": 1275,
+    "exact_brep_pairs": 146,
+    "overlap_gt_1e-4_mm3": 0
+  },
+  "Q4U-G1": {
+    "parts": 51,
+    "pairs": 1275,
+    "exact_brep_pairs": 146,
+    "overlap_gt_1e-4_mm3": 0
+  },
+  "S4-G4P": {
+    "parts": 51,
+    "pairs": 1275,
+    "exact_brep_pairs": 146,
+    "overlap_gt_1e-4_mm3": 0
+  },
+  "S0-G1": {
+    "parts": 51,
+    "pairs": 1275,
+    "exact_brep_pairs": 146,
+    "overlap_gt_1e-4_mm3": 0
+  },
+  "Q5-G5N": {
+    "parts": 51,
+    "pairs": 1275,
+    "exact_brep_pairs": 146,
+    "overlap_gt_1e-4_mm3": 0
+  },
+  "Q8-G8N": {
+    "parts": 51,
+    "pairs": 1275,
+    "exact_brep_pairs": 146,
+    "overlap_gt_1e-4_mm3": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "origin": "synthetic",
+  "specimen": "synthetic-mp",
+  "record": "mp-M-back",
+  "clockwise_convention": "positive by independent sign on reference shaft",
+  "calibration_id": "synthetic",
+  "dynamic_calibration": true,
+  "first_sign": 1,
+  "final_sign": -1,
+  "signed_validation": true,
+  "command_s": 1.0,
+  "r_sensor_from_B_m": [
+    0.48,
+    0.24,
+    -0.05
+  ],
+  "transform": [
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "force_bound_mN": 0.03,
+  "torque_bound_mNm": 0.01,
+  "position_bound_mm": 0.3,
+  "rpm_bound": 2.0,
+  "timing_bound_ms": 1.0,
+  "max_gap_ms": 3.0,
+  "torque_band_mNm": 1.0,
+  "dwell_s": 0.2,
+  "relative_band": 0.1
+}

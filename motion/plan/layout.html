@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>AIR-A · M1 · Манёвр в комнате</title>
+  <style><!--SCREEN--></style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <svg width="35" height="35" viewBox="0 0 42 42" aria-hidden="true">
+        <path d="M21 1 32 12 21 9 10 12Z M21 41 32 30 21 33 10 30Z" fill="#08786a"/>
+        <path d="M1 21 12 10 9 21 12 32Z M41 21 30 10 33 21 30 32Z" fill="#1d3345"/>
+        <path d="M21 12 30 21 21 30 12 21Z" stroke="#1d3345" stroke-width="1.7" fill="none"/>
+        <circle cx="21" cy="21" r="3" fill="#08786a"/>
+      </svg>
+      <b>AIR-A</b><span class="code">M1</span>
+      <span class="descriptor">Движение в помещении · Размах 1,35 м</span>
+      <button id="export" title="Скачать параметры и ряд из 401 отсчёта">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v10m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>
+        <span>Скачать CSV</span>
+      </button>
+    </header>
+    <div class="intro">
+      <h1>Манёвр в комнате</h1>
+      <p>Оцени, сколько места и тяги нужно Призраку для разгона, движения и остановки.</p>
+    </div>
+    <nav id="samples" aria-label="Примеры манёвров"></nav>
+    <main>
+      <section id="controls" aria-label="Условия расчёта">
+        <div class="segment">
+          <h2>Траектория</h2>
+          <div class="pair" id="modes" role="group" aria-label="Форма траектории">
+            <button type="button" value="arc">По дуге</button>
+            <button type="button" value="shift">Вбок</button>
+          </div>
+          <div id="route-fields"></div>
+        </div>
+        <details open>
+          <summary>Комната и положение</summary>
+          <div id="room-fields"></div>
+          <label class="check"><input type="checkbox" id="centered"><span>Ориентир в центре комнаты</span></label>
+          <p id="offset"></p>
+        </details>
+        <details>
+          <summary>Параметры аппарата</summary>
+          <label for="shell" class="select">Оценка инерции</label>
+          <select id="shell">
+            <option value="clear">Открытые щели</option>
+            <option value="wide">Раздвинутые панели</option>
+            <option value="solid">Закрытая оболочка</option>
+          </select>
+          <div id="air-fields"></div>
+        </details>
+        <button id="reset">Вернуть исходные значения</button>
+      </section>
+      <section class="work" aria-label="Результаты">
+        <div id="stats" aria-live="polite" aria-atomic="true">
+          <div><h3>Тяга на сектор</h3><strong id="effort">—</strong><small id="e-note"></small></div>
+          <div><h3>Мин. время</h3><strong id="quick">—</strong><small id="q-note"></small></div>
+          <div><h3>Место на полу</h3><strong id="area">—</strong><small id="a-note"></small></div>
+        </div>
+        <div class="view">
+          <div class="row"><h2>Траектория сверху</h2><span id="size"></span></div>
+          <div class="figure">
+            <div class="map"><svg id="map" role="img" aria-label="План комнаты, путь центра аппарата и зона, которую занимает его корпус"></svg></div>
+            <div class="side">
+              <h3>Зазор по траектории</h3>
+              <dl class="checks">
+                <div><dt>По ширине</dt><dd id="gx"></dd></div>
+                <div><dt>По глубине</dt><dd id="gy"></dd></div>
+                <div><dt>По высоте</dt><dd id="gz"></dd></div>
+                <div><dt>До ориентира</dt><dd id="gi"></dd></div>
+              </dl>
+              <span id="gap-note"></span>
+              <hr>
+              <div id="legend">
+                <div><i class="ref"></i>Ориентир Ø 60 см</div>
+                <div><i class="env"></i>Зона движения</div>
+                <div><i class="len"></i>Путь центра</div>
+                <div><i class="body"></i>Корпус и взгляд</div>
+              </div>
+            </div>
+          </div>
+          <div class="row chart-head">
+            <h2>Тяга на сектор</h2>
+            <div class="key"><span class="lead">С высотой</span><span class="flat">В плоскости</span><span class="cap">Лимит</span></div>
+          </div>
+          <svg id="plot" role="img" aria-label="Требуемая тяга в миллиньютонах за время манёвра"></svg>
+          <div class="probe">
+            <label for="cursor">Момент <b id="when"></b></label>
+            <input id="cursor" type="range" min="0" max="1000" value="250" step="1">
+            <div id="sample"></div>
+          </div>
+        </div>
+        <p id="guidance"></p>
+      </section>
+    </main>
+    <footer>
+      <details>
+        <summary>Как читать результат</summary>
+        <div class="notes">
+          <div>
+            <h3>Пространство</h3>
+            <p>План берёт крайние точки восьми панелей на всём пути. По высоте учтён ход панелей по 10 мм. Числа учитывают промежуточные углы между положениями на рисунке. При отключении привязки к центру программа сдвигает и ориентир, и весь путь, чтобы выровнять отступы от стен.</p>
+            <p>Ориентир — неподвижный условный цилиндр. В комнате нет мебели и сквозняков. Указанный отступ выбран для сравнения компоновок. Он не гарантирует безопасность рядом с человеком.</p>
+          </div>
+          <div>
+            <h3>Сила</h3>
+            <p>В каждом из четырёх секторов две независимо регулируемые группы щелей. Обе направлены в одну сторону по горизонтали и в разные стороны по вертикали. Условный предел сектора равен удвоенной предельной силе одной группы. Суммарная реакция корпуса и тяга открытого винта отличаются от этого параметра.</p>
+            <p>Расчёт удерживает корпус горизонтально, учитывает вращение вокруг вертикали и запас тяги вверх и вниз в каждый момент. «В плоскости» сохраняет компенсацию крена и тангажа при нулевом запросе по высоте. Реверс отключён.</p>
+          </div>
+          <div>
+            <h3>Ограничения</h3>
+            <p>Глаз смотрит на ориентир при облёте. При боковом смещении направление корпуса постоянно. Скорость меняется по кубическому закону. Минимальное время относится к выбранному профилю и предполагает мгновенную регулировку каждой группы.</p>
+            <p>Инерция и сопротивление воздуха заданы расчётными моделями. Параметр «закрытая оболочка» меняет только инерцию. Слышимость, достижимая тяга, устойчивость, ошибки датчиков и задержки ещё требуют испытаний. Программа не управляет приводами.</p>
+          </div>
+        </div>
+      </details>
+    </footer>
+  </div>
+  <script><!--SOLVER--></script>
+  <script><!--DRAW--></script>
+</body>
+</html>

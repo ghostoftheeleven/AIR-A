@@ -1,0 +1,23 @@
+{
+  "case": "blend",
+  "shape": "blend",
+  "gap": 7.0,
+  "rise": 9.2,
+  "length": 40.0,
+  "model": "transient",
+  "speed": 1.5,
+  "scheme": "linearUpwind",
+  "n": 20,
+  "nx": 104,
+  "complete": true,
+  "Re": 1390.728476821192,
+  "loss": 1.3740469011836078,
+  "sd": 0.09227845279806034,
+  "k": 1.0143225398324636,
+  "samples": 121,
+  "drift": 0.0032433944157710393,
+  "balance": 3.476189334200516e-10,
+  "backflow": -0.0,
+  "peak": 3.1119860663249703,
+  "t": 0.32
+}

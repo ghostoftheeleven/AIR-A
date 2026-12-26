@@ -1,0 +1,23 @@
+{
+  "case": "cosine_14",
+  "shape": "cosine",
+  "gap": 7.0,
+  "rise": 9.2,
+  "length": 40.0,
+  "model": "transient",
+  "speed": 1.5,
+  "scheme": "linearUpwind",
+  "n": 14,
+  "nx": 72,
+  "complete": true,
+  "Re": 1390.728476821192,
+  "loss": 1.402527970103667,
+  "sd": 0.14156962963531342,
+  "k": 1.0353472880701349,
+  "samples": 121,
+  "drift": -0.0030844012814006394,
+  "balance": 5.095238764121338e-10,
+  "backflow": -0.0,
+  "peak": 3.1450438581933193,
+  "t": 0.32
+}

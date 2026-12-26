@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216.0mm" height="84.0mm" viewBox="-2 -2 216.0 84.0">
+<title>G1 — Уплотнение у кассеты</title>
+<g fill="none" stroke="#111" stroke-width="0.15">
+<rect x="0" y="0" width="212.0" height="80.0"/>
+<rect x="14.400000000000006" y="2.3999999999999986" width="183.2" height="75.2"/>
+<circle cx="6.0" cy="20.0" r="1.9"/>
+<circle cx="6.0" cy="60.0" r="1.9"/>
+<circle cx="206.0" cy="20.0" r="1.9"/>
+<circle cx="206.0" cy="60.0" r="1.9"/></g>
+</svg>

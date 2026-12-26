@@ -1,0 +1,167 @@
+<div id="air-a-balance" lang="ru">
+  <style>
+    #air-a-balance {container-type:inline-size;display:grid;gap:12px;--ar-line:color-mix(in srgb,var(--foreground) 36%,var(--background));--ar-grid:color-mix(in srgb,var(--viz-series-1) 35%,var(--background));--ar-foil:color-mix(in srgb,var(--viz-series-1) 7%,var(--background));--ar-fin:color-mix(in srgb,var(--viz-series-1) 19%,var(--background));--ar-balance:color-mix(in srgb,var(--viz-series-1) 60%,var(--foreground));--ar-heavy:color-mix(in srgb,var(--viz-series-2) 53%,var(--foreground))}
+    #air-a-balance .ar-heading {padding-right:65px}
+    #air-a-balance .ar-content {display:grid;grid-template-columns:0.92fr 1.08fr;align-items:center;gap:16px}
+    #air-a-balance .ar-drawing {width:100%;height:244px;display:block;min-width:0}
+    #air-a-balance .ar-readings {display:grid;gap:8px;align-content:center;min-width:0}
+    #air-a-balance .ar-line {display:flex;align-items:baseline;gap:12px;justify-content:space-between}
+    #air-a-balance .ar-num {font-weight:500;white-space:nowrap}
+    #air-a-balance .ar-balance {color:var(--ar-balance);font-weight:500}
+    #air-a-balance .ar-over {color:var(--ar-heavy)}
+    #air-a-balance .ar-note {font-size:0.88em;color:var(--muted-foreground)}
+    #air-a-balance .ar-section {display:grid;gap:5px}
+    @container (max-width:540px) {
+      #air-a-balance .ar-content {grid-template-columns:minmax(0,1fr);gap:10px}
+      #air-a-balance .ar-drawing {height:155px}
+      #air-a-balance .ar-readings {gap:5px}
+    }
+  </style>
+  <h2 class="ar-heading">Плавучесть и тяга</h2>
+  <div class="ar-content">
+    <svg class="ar-drawing" role="img" aria-label="Объём газовой ячейки и диаметр сферы">
+      <g data-orb></g>
+    </svg>
+    <div class="ar-readings tabular-nums" aria-live="polite" aria-atomic="true">
+      <div class="ar-line"><span>Подъём газа</span><span class="ar-num" data-lift></span></div>
+      <div class="ar-line"><span>Оболочка и оборудование</span><span class="ar-num" data-weight></span></div>
+      <div class="ar-line ar-balance" data-balance><span data-kind></span><span class="ar-num" data-delta></span></div>
+      <hr>
+      <div class="ar-line"><span>Тяга вверх</span><span class="ar-num" data-up></span></div>
+      <div class="ar-line"><span>Тяга вперёд</span><span class="ar-num" data-across></span></div>
+      <div class="ar-line"><span>Суммарная тяга</span><span class="ar-num" data-force></span></div>
+      <div class="ar-line"><span>Скорость струи на стенде</span><span class="ar-num" data-jet></span></div>
+    </div>
+  </div>
+  <div class="ar-section">
+    <div class="viz-controls">
+      <label class="form-label"><span>Диаметр ячейки</span><output class="tabular-nums" data-val="diameterCm"></output>
+        <input type="range" class="form-range" aria-label="Диаметр ячейки в сантиметрах" data-key="diameterCm" min="20" max="90" value="60" step="1">
+      </label>
+      <label class="form-label"><span>Оборудование</span><output class="tabular-nums" data-val="equipmentG"></output>
+        <input type="range" class="form-range" aria-label="Масса оборудования без оболочки в граммах" data-key="equipmentG" min="5" max="220" value="70" step="1">
+      </label>
+    </div>
+    <div class="viz-controls">
+      <label class="form-label"><span>Воздушная скорость</span><output class="tabular-nums" data-val="speedMs"></output>
+        <input type="range" class="form-range" aria-label="Скорость в метрах в секунду" data-key="speedMs" min="0" max="1.5" value="0.3" step="0.05">
+      </label>
+      <label class="form-label"><span>Сечение выходной струи</span><output class="tabular-nums" data-val="outletCm2"></output>
+        <input type="range" class="form-range" aria-label="Эффективное сечение струи в квадратных сантиметрах" data-key="outletCm2" min="5" max="150" value="20" step="5">
+      </label>
+    </div>
+    <label class="form-check form-switch">
+      <input class="form-check-input" type="checkbox" checked data-he>
+      <span class="form-check-label">Гелий вместо воздуха</span>
+    </label>
+  </div>
+  <div class="ar-note">Равномерное движение · 20 °C · 1 атм · C<sub>d</sub> 0,47 · плёнка 27,6 г/м² · швы и клапан 5 г · избыток подъёма погашен балластом</div>
+  <script>
+    (() => {
+      const root=document.getElementById("air-a-balance");
+      const el=sel=>root.querySelector(sel);
+      const fields=Array.from(root.querySelectorAll("[data-key]"));
+      const gas=el("[data-he]");
+      const svg=el("svg");
+      const orb=el("[data-orb]");
+      const fmt=(n,d=1)=>n.toLocaleString("ru-RU",{minimumFractionDigits:d,maximumFractionDigits:d});
+      const units={diameterCm:" см",equipmentG:" г",speedMs:" м/с",outletCm2:" см²"};
+      const values=()=>Object.fromEntries(fields.map(f=>[f.dataset.key,f.valueAsNumber]).concat([["helium",gas.checked]]));
+      const rho=101325*0.02896546/(8.314462618*293.15);
+      const info=(key,value)=>{el("[data-"+key+"]").textContent=value};
+      function draw(d,volume,helium){
+        const w=Math.round(svg.getBoundingClientRect().width);
+        const h=Math.round(svg.getBoundingClientRect().height);
+        if(w<1||h<1)return;
+        const x=w/2,y=h/2+1;
+        const r=Math.min(w/3.2,(h-45)/2)*d/90;
+        svg.setAttribute("viewBox","0 0 "+w+" "+h);
+        svg.setAttribute("aria-label","Диаметр "+d+" см. "+(helium?"Гелий":"Воздух")+" "+fmt(volume)+" л.");
+        orb.replaceChildren();
+        function put(tag,attrs,parent=orb,label){
+          const item=document.createElementNS("http://www.w3.org/2000/svg",tag);
+          Object.entries(attrs).forEach(([k,v])=>item.setAttribute(k,String(v)));
+          if(label!==undefined)item.textContent=label;
+          parent.appendChild(item);
+          return item;
+        }
+        const blue=helium?"var(--ar-balance)":"var(--ar-line)";
+        const rim=helium?"var(--ar-grid)":"var(--ar-line)";
+        const ball=put("g",{transform:"translate("+x+" "+y+")","stroke-linejoin":"round"});
+        put("circle",{r:r,stroke:blue,fill:helium?"var(--ar-foil)":"var(--background)","stroke-width":1.1},ball);
+        for(const f of [.35,.72]){
+          put("ellipse",{rx:r*f,ry:r,stroke:rim,fill:"none","stroke-width":.8},ball);
+        }
+        for(const f of [-.61,-.3,0,.3,.61]){
+          put("ellipse",{cy:r*f,rx:r*Math.sqrt(1-f*f),ry:.10*r*(1-f*f),stroke:rim,fill:"none","stroke-width":.75},ball);
+        }
+        for(const side of [-1,1]) for(const dir of [-1,1]){
+          const fin=put("g",{transform:"scale("+side+" "+dir+")"},ball);
+          const points=[[.66,.35],[1.04,.25],[1.32,.49],[1.17,.77],[.88,.64]];
+          const coords=points.map(a=>[a[0]*r,a[1]*r]);
+          put("polygon",{points:coords.map(c=>c.join(",")).join(" "),fill:"var(--ar-fin)",stroke:blue,"stroke-width":1},fin);
+          for(const j of [0,1]) put("line",{x1:coords[j][0],y1:coords[j][1],x2:coords[3][0],y2:coords[3][1],stroke:blue,"stroke-width":.8},fin);
+        }
+        put("circle",{r:.33*r,fill:"var(--background)",stroke:blue,"stroke-width":1.5},ball);
+        put("circle",{r:.23*r,fill:"var(--ar-fin)",stroke:blue},ball);
+        put("circle",{r:.14*r,fill:blue},ball);
+        put("circle",{r:.044*r,cx:-.045*r,cy:-.045*r,fill:"var(--background)"},ball);
+        const textStyle={"text-anchor":"middle",fill:"var(--foreground)","font-size":13,"font-weight":500};
+        const dim=y-r-12;
+        if(r>45)for(const side of [-1,1]){
+          put("line",{x1:x+side*32,x2:x+side*r,y1:dim,y2:dim,stroke:"var(--ar-line)"});
+          put("line",{x1:x+side*r,x2:x+side*r,y1:dim-3,y2:dim+4,stroke:"var(--ar-line)"});
+        }
+        put("text",{...textStyle,x:x,y:dim+4},orb,"Ø "+d+" см");
+        put("text",{...textStyle,x:x,y:y+r+16},orb,fmt(volume)+" л");
+      }
+      function update(){
+        const a=values(),d=a.diameterCm/100,area=Math.PI*d*d/4;
+        const volume=area*d*2/3;
+        const lift=a.helium?volume*rho*(1-.004002602/.02896546)*1000:0;
+        const dry=4*area*27.6+5+a.equipmentG;
+        const extra=lift-dry;
+        const up=Math.max(0,-extra)*9.80665;
+        const across=.5*.47*rho*area*a.speedMs*a.speedMs*1000;
+        const force=Math.hypot(up,across);
+        const jet=Math.sqrt(force*.001/(rho*a.outletCm2*.0001));
+        for(const f of fields){
+          const k=f.dataset.key;
+          const v=fmt(a[k],k==="speedMs"?2:0)+units[k];
+          f.setAttribute("aria-valuetext",v);
+          el('[data-val="'+k+'"]').textContent=v;
+        }
+        const mn=n=>n>0&&n<.01?"< 0,01 мН":fmt(n,n>0&&n<1?2:1)+" мН";
+        info("lift",fmt(lift)+" г");
+        info("weight",fmt(dry)+" г");
+        info("kind",extra>=0?"Балласт до равновесия":"Перегруз");
+        info("delta",Math.abs(extra)<.05?"< 0,05 г":fmt(Math.abs(extra))+" г");
+        el("[data-balance]").classList.toggle("ar-over",extra<0);
+        info("up",mn(up));info("across",mn(across));info("force",mn(force));
+        info("jet",fmt(jet,2)+" м/с");
+        draw(a.diameterCm,volume*1000,a.helium);
+      }
+      function restore(state){
+        const data=state?.modelContent;
+        fields.forEach(f=>{
+          const n=data?.[f.dataset.key];
+          f.value=Number.isFinite(n)&&n>=+f.min&&n<=+f.max?n:f.defaultValue;
+        });
+        gas.checked=typeof data?.helium==="boolean"?data.helium:true;
+        update();
+      }
+      restore(window.openai?.widgetState);
+      window.addEventListener("openai:set_globals",e=>{
+        const g=e.detail?.globals;
+        if(g&&"widgetState" in g) restore(g.widgetState);
+      });
+      for(const field of [...fields,gas]){
+        field.addEventListener("input",update);
+        field.addEventListener("change",()=>{
+          window.openai?.setWidgetState?.({modelContent:values(),privateContent:null}).catch(()=>{});
+        });
+      }
+      new ResizeObserver(update).observe(svg);
+    })();
+  </script>
+</div>

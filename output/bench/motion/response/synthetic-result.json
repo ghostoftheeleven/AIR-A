@@ -1,0 +1,156 @@
+{
+  "configuration": {
+    "origin": "synthetic",
+    "specimen": "ARTIFICIAL / NO MOTOR",
+    "record": "two fixed vectors, ideal steps",
+    "clockwise_convention": "positive by independent sign on reference shaft",
+    "calibration_id": "synthetic",
+    "dynamic_calibration": true,
+    "first_sign": 1,
+    "final_sign": -1,
+    "signed_validation": true,
+    "command_s": 1.0,
+    "r_sensor_from_B_m": [
+      0.48,
+      0.24,
+      -0.05
+    ],
+    "transform": [
+      [
+        0,
+        -1,
+        0
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "force_bound_mN": 0.03,
+    "torque_bound_mNm": 0.01,
+    "position_bound_mm": 0.3,
+    "rpm_bound": 2.0,
+    "timing_bound_ms": 1.0,
+    "max_gap_ms": 3.0,
+    "torque_band_mNm": 1.0,
+    "dwell_s": 0.2,
+    "relative_band": 0.1
+  },
+  "trace_sha256": "3f98fd3a9d03637fbd73e6e04a030d14a6c3d8d9137b174cfe7e37aafe17274c",
+  "samples": 1251,
+  "max_gap_ms": 2.000000000000224,
+  "tare_F_mN": {
+    "center_sensor": [
+      3.0,
+      1.0,
+      2.0
+    ],
+    "observed_radius": 0.0,
+    "change_norm": 0.0
+  },
+  "tare_M_mNm": {
+    "center_sensor": [
+      -0.3100000000000006,
+      0.8400000000000025,
+      -1.0200000000000018
+    ],
+    "observed_radius": 3.1699735137434257e-15,
+    "change_norm": 2.7313517226052007e-15
+  },
+  "first": {
+    "F_mN": [
+      -80.0,
+      -60.0,
+      25.0
+    ],
+    "M_B_mNm": [
+      5.250000000000001,
+      -12.75,
+      -13.80000000000004
+    ],
+    "rpm": 1200.0,
+    "F_error_mN": 0.06,
+    "M_B_error_mNm": 0.08328012333984408,
+    "F_spread_mN": 0.0,
+    "M_spread_mNm": 4.444443392229688e-14,
+    "magnitude_mN": 103.07764064044152,
+    "horizontal_mN": 100.0,
+    "unit": [
+      -0.7761140001162655,
+      -0.5820855000871992,
+      0.24253562503633297
+    ],
+    "elevation_deg": 14.036243467926479,
+    "cone_deg": 0.033351044354111695,
+    "azimuth_deg": -143.13010235415598,
+    "azimuth_bound_deg": 0.034377469770497784
+  },
+  "second": {
+    "F_mN": [
+      36.0,
+      48.0,
+      15.0
+    ],
+    "M_B_mNm": [
+      6.299999999999978,
+      -4.499999999999999,
+      -0.7199999999999992
+    ],
+    "rpm": -1100.0,
+    "F_error_mN": 0.06,
+    "M_B_error_mNm": 0.07091080646299111,
+    "F_spread_mN": 0.0,
+    "M_spread_mNm": 2.4910841726467663e-14,
+    "magnitude_mN": 61.84658438426491,
+    "horizontal_mN": 60.0,
+    "unit": [
+      0.5820855000871992,
+      0.7761140001162655,
+      0.24253562503633297
+    ],
+    "elevation_deg": 14.036243467926479,
+    "cone_deg": 0.05558507950382785,
+    "azimuth_deg": 53.13010235415598,
+    "azimuth_bound_deg": 0.0572957890623832
+  },
+  "time_to_band_s": 0.19199999999999995,
+  "last_outside_s": 0.18999999999999995,
+  "timing_enclosure_s": [
+    0.18899999999999995,
+    0.19299999999999995
+  ],
+  "observed_in_band_s": 0.6060000000000001,
+  "impulse_vs_zero_mNs": {
+    "vector": [
+      -3.055200000000005,
+      -1.506933333333003,
+      1.9353333333330016
+    ],
+    "norm_integral": 7.9795837541122285,
+    "peak": 103.07764064044152
+  },
+  "angular_impulse_vs_zero_mNms": {
+    "vector": [
+      0.5240900000002706,
+      -0.8693499999998403,
+      -0.7858959999998402
+    ],
+    "norm_integral": 1.3634022604286642,
+    "peak": 19.508075251033862
+  },
+  "peak_until_second_mN": 103.07764064044152,
+  "peak_over_final": 1.6666666666666667,
+  "second_over_first": 0.6,
+  "angle_between_deg": 147.64043728796037,
+  "negative_over_positive": 0.6,
+  "ratio_bounds": [
+    0.5990692050021322,
+    0.6009318792335292
+  ]
+}

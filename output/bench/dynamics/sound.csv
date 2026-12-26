@@ -1,0 +1,17 @@
+model,pwm,rpm,separate_freefield_dBA,near_6dBA_floor,four_equal_increase_dB,four_equal_margin_dB,credit,source
+G1,40,949,7.7,True,0.3119974488,5.411146843,Cybenetics,https://www.cybenetics.com/evaluations/fans/4/en/pdf/
+G1,50,1174,14,False,1.198268598,-0.8888531571,Cybenetics,https://www.cybenetics.com/evaluations/fans/4/en/pdf/
+G1,60,1391,19.3,False,3.173557612,-6.188853157,Cybenetics,https://www.cybenetics.com/evaluations/fans/4/en/pdf/
+G1,70,1589,23,False,5.470148719,-9.888853157,Cybenetics,https://www.cybenetics.com/evaluations/fans/4/en/pdf/
+G1,75,1677,25.6,False,7.476148833,-12.48885316,Cybenetics,https://www.cybenetics.com/evaluations/fans/4/en/pdf/
+G1,80,1764,26.4,False,8.143499665,-13.28885316,Cybenetics,https://www.cybenetics.com/evaluations/fans/4/en/pdf/
+G1,90,1960,29,False,10.43265808,-15.88885316,Cybenetics,https://www.cybenetics.com/evaluations/fans/4/en/pdf/
+G1,100,2134,31.3,False,12.56794228,-18.18885316,Cybenetics,https://www.cybenetics.com/evaluations/fans/4/en/pdf/
+G2,40,725,6,True,0.2133694091,7.111146843,Cybenetics,https://www.cybenetics.com/evaluations/fans/195/en/pdf/
+G2,50,906,9.4,True,0.4538915402,3.711146843,Cybenetics,https://www.cybenetics.com/evaluations/fans/195/en/pdf/
+G2,60,1091,15.5,False,1.610106501,-2.388853157,Cybenetics,https://www.cybenetics.com/evaluations/fans/195/en/pdf/
+G2,70,1265,19.1,False,3.07101852,-5.988853157,Cybenetics,https://www.cybenetics.com/evaluations/fans/195/en/pdf/
+G2,75,1364,21.6,False,4.515335747,-8.488853157,Cybenetics,https://www.cybenetics.com/evaluations/fans/195/en/pdf/
+G2,80,1464,23.9,False,6.133119413,-10.78885316,Cybenetics,https://www.cybenetics.com/evaluations/fans/195/en/pdf/
+G2,90,1632,26.5,False,8.22831453,-13.38885316,Cybenetics,https://www.cybenetics.com/evaluations/fans/195/en/pdf/
+G2,100,1818,29.8,False,11.16601332,-16.68885316,Cybenetics,https://www.cybenetics.com/evaluations/fans/195/en/pdf/

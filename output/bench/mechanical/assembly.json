@@ -1,0 +1,630 @@
+{
+  "cadquery": "2.8.0",
+  "size": {
+    "length": 40.0,
+    "rise": 9.2,
+    "gap": 7.0,
+    "count": 8,
+    "blade": 1.2
+  },
+  "parts": [
+    {
+      "name": "F0",
+      "group": "hub",
+      "code": "F0",
+      "material": "fan",
+      "solid_cm3": 112.2469347544384,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "A_adapter",
+      "group": "face",
+      "code": "A",
+      "material": "face",
+      "solid_cm3": 197.7757611788669,
+      "explode": [
+        0.0,
+        70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "A_pad",
+      "group": "hub",
+      "code": "G0",
+      "material": "seal",
+      "solid_cm3": 4.693155374355235,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "A_gasket",
+      "group": "face_seal",
+      "code": "G1",
+      "material": "seal",
+      "solid_cm3": 1.568997701041064,
+      "explode": [
+        17.76927012903461,
+        91.63915523030875,
+        0.0
+      ]
+    },
+    {
+      "name": "A_cassette",
+      "group": "face_cassette",
+      "code": "Q",
+      "material": "screen",
+      "solid_cm3": 266.2174160832865,
+      "explode": [
+        30.461605935487903,
+        107.09569468052928,
+        0.0
+      ]
+    },
+    {
+      "name": "A_mask",
+      "group": "face_mask",
+      "code": "M848",
+      "material": "mask",
+      "solid_cm3": 58.51802482498594,
+      "explode": [
+        58.384744709685144,
+        141.10008147101445,
+        0.0
+      ]
+    },
+    {
+      "name": "A_cap_0",
+      "group": "face_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.4953898915629406,
+      "explode": [
+        112.9617886774343,
+        207.56320110696277,
+        0.0
+      ]
+    },
+    {
+      "name": "A_disc_0",
+      "group": "face_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642501,
+      "explode": [
+        112.9617886774343,
+        207.56320110696277,
+        0.0
+      ]
+    },
+    {
+      "name": "A_nut_0",
+      "group": "face_nuts",
+      "code": "",
+      "material": "brass",
+      "solid_cm3": 0.044759021074151376,
+      "explode": [
+        0.0,
+        70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "A_cap_1",
+      "group": "face_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.4953898915629406,
+      "explode": [
+        112.9617886774343,
+        207.56320110696277,
+        0.0
+      ]
+    },
+    {
+      "name": "A_disc_1",
+      "group": "face_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642501,
+      "explode": [
+        112.9617886774343,
+        207.56320110696277,
+        0.0
+      ]
+    },
+    {
+      "name": "A_nut_1",
+      "group": "face_nuts",
+      "code": "",
+      "material": "brass",
+      "solid_cm3": 0.044759021074151376,
+      "explode": [
+        0.0,
+        70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "A_cap_2",
+      "group": "face_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.4953898915629406,
+      "explode": [
+        112.9617886774343,
+        207.56320110696277,
+        0.0
+      ]
+    },
+    {
+      "name": "A_disc_2",
+      "group": "face_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642392,
+      "explode": [
+        112.9617886774343,
+        207.56320110696277,
+        0.0
+      ]
+    },
+    {
+      "name": "A_nut_2",
+      "group": "face_nuts",
+      "code": "",
+      "material": "brass",
+      "solid_cm3": 0.04475902107415135,
+      "explode": [
+        0.0,
+        70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "A_cap_3",
+      "group": "face_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.4953898915629406,
+      "explode": [
+        112.9617886774343,
+        207.56320110696277,
+        0.0
+      ]
+    },
+    {
+      "name": "A_disc_3",
+      "group": "face_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642392,
+      "explode": [
+        112.9617886774343,
+        207.56320110696277,
+        0.0
+      ]
+    },
+    {
+      "name": "A_nut_3",
+      "group": "face_nuts",
+      "code": "",
+      "material": "brass",
+      "solid_cm3": 0.04475902107415135,
+      "explode": [
+        0.0,
+        70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "B_adapter",
+      "group": "flank",
+      "code": "B",
+      "material": "flank",
+      "solid_cm3": 172.02610709115459,
+      "explode": [
+        0.0,
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "B_pad",
+      "group": "hub",
+      "code": "G0",
+      "material": "seal",
+      "solid_cm3": 4.693155374355235,
+      "explode": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "B_gasket",
+      "group": "flank_seal",
+      "code": "G1",
+      "material": "seal",
+      "solid_cm3": 1.568997701041084,
+      "explode": [
+        12.407661766888502,
+        -95.10079539533545,
+        0.0
+      ]
+    },
+    {
+      "name": "B_cassette",
+      "group": "flank_cassette",
+      "code": "Q",
+      "material": "screen",
+      "solid_cm3": 266.2174160832868,
+      "explode": [
+        21.270277314666004,
+        -113.0299349634322,
+        0.0
+      ]
+    },
+    {
+      "name": "B_mask",
+      "group": "flank_mask",
+      "code": "M848",
+      "material": "mask",
+      "solid_cm3": 58.51802482498607,
+      "explode": [
+        40.76803151977651,
+        -152.47404201324505,
+        0.0
+      ]
+    },
+    {
+      "name": "B_cap_0",
+      "group": "flank_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.4953898915629407,
+      "explode": [
+        78.87727837521976,
+        -229.56934215606108,
+        0.0
+      ]
+    },
+    {
+      "name": "B_disc_0",
+      "group": "flank_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642586,
+      "explode": [
+        78.87727837521976,
+        -229.56934215606108,
+        0.0
+      ]
+    },
+    {
+      "name": "B_nut_0",
+      "group": "flank_nuts",
+      "code": "",
+      "material": "brass",
+      "solid_cm3": 0.04475902107415142,
+      "explode": [
+        0.0,
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "B_cap_1",
+      "group": "flank_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.4953898915629407,
+      "explode": [
+        78.87727837521976,
+        -229.56934215606108,
+        0.0
+      ]
+    },
+    {
+      "name": "B_disc_1",
+      "group": "flank_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642586,
+      "explode": [
+        78.87727837521976,
+        -229.56934215606108,
+        0.0
+      ]
+    },
+    {
+      "name": "B_nut_1",
+      "group": "flank_nuts",
+      "code": "",
+      "material": "brass",
+      "solid_cm3": 0.04475902107415142,
+      "explode": [
+        0.0,
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "B_cap_2",
+      "group": "flank_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.49538989156294044,
+      "explode": [
+        78.87727837521976,
+        -229.56934215606108,
+        0.0
+      ]
+    },
+    {
+      "name": "B_disc_2",
+      "group": "flank_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.0152210164066426,
+      "explode": [
+        78.87727837521976,
+        -229.56934215606108,
+        0.0
+      ]
+    },
+    {
+      "name": "B_nut_2",
+      "group": "flank_nuts",
+      "code": "",
+      "material": "brass",
+      "solid_cm3": 0.0447590210741514,
+      "explode": [
+        0.0,
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "B_cap_3",
+      "group": "flank_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.49538989156294044,
+      "explode": [
+        78.87727837521976,
+        -229.56934215606108,
+        0.0
+      ]
+    },
+    {
+      "name": "B_disc_3",
+      "group": "flank_hardware",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642597,
+      "explode": [
+        78.87727837521976,
+        -229.56934215606108,
+        0.0
+      ]
+    },
+    {
+      "name": "B_nut_3",
+      "group": "flank_nuts",
+      "code": "",
+      "material": "brass",
+      "solid_cm3": 0.0447590210741514,
+      "explode": [
+        0.0,
+        -70.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_bolt_0",
+      "group": "core_bolt",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.389361139504285,
+      "explode": [
+        0.0,
+        -140.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_disc_0",
+      "group": "core_disc",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642548,
+      "explode": [
+        0.0,
+        -82.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_ring_0",
+      "group": "core_ring",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642548,
+      "explode": [
+        0.0,
+        82.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_lock_0",
+      "group": "core_lock",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.07459836845691906,
+      "explode": [
+        0.0,
+        100.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_bolt_1",
+      "group": "core_bolt",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.389361139504285,
+      "explode": [
+        0.0,
+        -140.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_disc_1",
+      "group": "core_disc",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642548,
+      "explode": [
+        0.0,
+        -82.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_ring_1",
+      "group": "core_ring",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642548,
+      "explode": [
+        0.0,
+        82.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_lock_1",
+      "group": "core_lock",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.07459836845691906,
+      "explode": [
+        0.0,
+        100.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_bolt_2",
+      "group": "core_bolt",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.389361139504285,
+      "explode": [
+        0.0,
+        -140.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_disc_2",
+      "group": "core_disc",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642548,
+      "explode": [
+        0.0,
+        -82.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_ring_2",
+      "group": "core_ring",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642548,
+      "explode": [
+        0.0,
+        82.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_lock_2",
+      "group": "core_lock",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.07459836845691906,
+      "explode": [
+        0.0,
+        100.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_bolt_3",
+      "group": "core_bolt",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.389361139504285,
+      "explode": [
+        0.0,
+        -140.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_disc_3",
+      "group": "core_disc",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642548,
+      "explode": [
+        0.0,
+        -82.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_ring_3",
+      "group": "core_ring",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.015221016406642548,
+      "explode": [
+        0.0,
+        82.0,
+        0.0
+      ]
+    },
+    {
+      "name": "C_lock_3",
+      "group": "core_lock",
+      "code": "",
+      "material": "steel",
+      "solid_cm3": 0.07459836845691906,
+      "explode": [
+        0.0,
+        100.0,
+        0.0
+      ]
+    }
+  ],
+  "step_delta_pct": -1.5439871603462052e-10,
+  "mm_assembly": [
+    221.25022125244143,
+    405.39634704589844,
+    148.00000000000003
+  ]
+}

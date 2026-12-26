@@ -1,0 +1,23 @@
+{
+  "case": "quartic_slowstep",
+  "shape": "quartic",
+  "gap": 7.0,
+  "rise": 9.2,
+  "length": 40.0,
+  "model": "transient",
+  "speed": 1.5,
+  "scheme": "linearUpwind",
+  "n": 28,
+  "nx": 144,
+  "complete": true,
+  "Re": 1390.728476821192,
+  "loss": 1.1241322019954278,
+  "sd": 0.35277593172953015,
+  "k": 0.8298353056604274,
+  "samples": 121,
+  "drift": -0.017893879409401015,
+  "balance": 1.3619047476859844e-10,
+  "backflow": -0.0,
+  "peak": 3.024859361881383,
+  "t": 0.32
+}

@@ -1,0 +1,9 @@
+{
+  "scale_g": 0.02,
+  "air_K": 0.2,
+  "pressure_Pa": 80.0,
+  "humidity_pp": 1.5,
+  "delta_K": 0.15,
+  "gauge_Pa": 5.0,
+  "moles_fraction": 0.03
+}

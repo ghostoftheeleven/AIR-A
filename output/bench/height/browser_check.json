@@ -1,0 +1,132 @@
+[
+  {
+    "case": "load_0",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "load_10",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "load_30",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "load_100",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "load_250",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "load_500",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "load_1000",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "load_2000",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "load_3200",
+    "ticks": 79,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "draft_3",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "draft_5",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "draft_10",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "draft_15",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "heat_100",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "heat_500",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "heat_1000",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "vent",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "slow",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "under",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "noisy",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "loss",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "room",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "test_0",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "test_1",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "test_2",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  },
+  {
+    "case": "test_3",
+    "ticks": 3000,
+    "max_z_diff_m": 0.0
+  }
+]

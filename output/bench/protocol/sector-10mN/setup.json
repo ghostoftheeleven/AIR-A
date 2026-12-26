@@ -1,0 +1,17 @@
+{
+  "date": "",
+  "room_and_conditions": "",
+  "device_and_axis": "",
+  "receiver_position": "",
+  "sound_meter": "",
+  "force_chain": "",
+  "force_check": "",
+  "power_meter": "",
+  "mount_cables_guards": "",
+  "speed_source": "",
+  "level_allowance_dB": null,
+  "chain_floor_max_dBA": null,
+  "force_allowance_mN": null,
+  "cal_before_dB": null,
+  "cal_after_dB": null
+}

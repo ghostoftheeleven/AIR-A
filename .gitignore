@@ -1,0 +1,27 @@
+# Локальные настройки, окружения и ключи
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+*.pem
+*.key
+*.pfx
+*.p12
+.netrc
+.git-credentials
+
+# Промежуточные файлы инструментов
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+.DS_Store
+*.blend[0-9]
+*.swp
+*.gcode
+
+# Распакованные рабочие каталоги OpenFOAM
+/foam/run/
