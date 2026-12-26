@@ -1,0 +1,78 @@
+{
+  "openfoam": "v1912",
+  "paused_on": "2026-12-26",
+  "cases": [
+    {
+      "file": "AIR-A-foam-fine-cosine_64.tar.zst",
+      "bytes": 194619101,
+      "sha256": "4f13eec8e50b908c6d6cffb1cd0ade37015d1f960dd76c6a159ebcc06b314a77",
+      "folder": "foam/run/fine/cosine_64_n9skklah/cosine_64",
+      "latest_directory": "0.077333333333",
+      "uncompressed": 480028881,
+      "files": 484
+    },
+    {
+      "file": "AIR-A-foam-finite-base-quartic_0.tar.zst",
+      "bytes": 185004766,
+      "sha256": "77962de286761fc26baada4ffe2b6fb71f2ba1b00c659d8a0f893d208ec2558d",
+      "folder": "foam/run/finite/base/quartic_0_1b4n6i2_/quartic_0",
+      "latest_directory": "0.29938888889",
+      "uncompressed": 439906747,
+      "files": 697
+    },
+    {
+      "file": "AIR-A-foam-finite-finer-quartic_848.tar.zst",
+      "bytes": 691888746,
+      "sha256": "7cadd1de665349029ebc8e22d636213c603ebe28203347daebe1fbd96ffa43f0",
+      "folder": "foam/run/finite/finer/quartic_848_67za9d4g/quartic_848",
+      "latest_directory": "0.54181111111",
+      "uncompressed": 1630697191,
+      "files": 1161
+    },
+    {
+      "file": "AIR-A-foam-finite-finerN-quartic_648.tar.zst",
+      "bytes": 42722902,
+      "sha256": "acb1d8bae6e69a75ce207e6a842898909031041a8dc56e48cde052df46aa6b01",
+      "folder": "foam/run/finite/finerN/quartic_648_j6atxfao/quartic_648",
+      "latest_directory": "0.0341",
+      "uncompressed": 113560673,
+      "files": 89
+    },
+    {
+      "file": "AIR-A-foam-finite-pair14-quartic_648_75.tar.zst",
+      "bytes": 253926870,
+      "sha256": "e41bdf88079c6d462854f5175c66071dfe9813de86493af7c856b7c7e90370a8",
+      "folder": "foam/run/finite/pair14/quartic_648_75_1flh8874/quartic_648_75",
+      "latest_directory": "0.85628888889",
+      "uncompressed": 606537373,
+      "files": 921
+    },
+    {
+      "file": "AIR-A-foam-finite-room-wider.tar.zst",
+      "bytes": 361425204,
+      "sha256": "b69f8fb05da27f70b1f2e806f52e81da8c21f9646859ab489652f3e5c5a32e99",
+      "folder": "foam/run/finite/room/wider_rct60ts2/wider",
+      "latest_directory": "0.3675",
+      "uncompressed": 861974164,
+      "files": 817
+    },
+    {
+      "file": "AIR-A-foam-span-refine-quarter.tar.zst",
+      "bytes": 369449790,
+      "sha256": "3885090adbc31fdc20384bf93968f78b1f8aca77690a3113c029ee0560875704",
+      "folder": "foam/run/span/refine/quarter_nlij27va/quarter",
+      "latest_directory": "0.10888888889",
+      "uncompressed": 872257996,
+      "files": 413
+    },
+    {
+      "file": "AIR-A-foam-span-screen-center.tar.zst",
+      "bytes": 290622574,
+      "sha256": "3eff9cb52c740e1a20d5981d044b0b6443016e0a2bad5b82ae88195267ed4738",
+      "folder": "foam/run/span/screen/center_g_6l9fhh/center",
+      "latest_directory": "0.18444444444",
+      "uncompressed": 682278353,
+      "files": 685
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "quarter_wave_Hz": {
+    "250": {
+      "port_mm": [
+        -73.0,
+        -71.0,
+        37.0132
+      ],
+      "axis": [
+        -0.5199,
+        -0.257,
+        0.8146
+      ],
+      "length_tested_mm": 323.4596894154699,
+      "tip_mm": [
+        -241.1813,
+        -154.1343,
+        300.5088
+      ],
+      "bore_mm": 26.0,
+      "envelope_mm": 30.0,
+      "root_envelope_mm": 30.0,
+      "radial_gap_after_s24_mm": 10.0,
+      "flange_max_v_mm": -51.8877,
+      "shaft_clearance_mm": 5.8623,
+      "upper_wall_ray_count": 433,
+      "upper_wall_sminmax_mm": [
+        [
+          -8.5643,
+          -3.5591
+        ],
+        [
+          8.1989,
+          12.2637
+        ]
+      ],
+      "wall_thickness_parallel_mm": [
+        3.2908,
+        5.6881
+      ],
+      "aperture_span_uv_mm": [
+        25.417,
+        28.2962
+      ],
+      "all_intersected_B_triangles_s_minmax_mm": [
+        -9.9838,
+        14.2521
+      ],
+      "all_B_triangles_count": 2311,
+      "rim_margin_mm": 7.9701,
+      "rim_envelope_margin_mm": 7.9693,
+      "gas_margin_bound_mm": 61.4389,
+      "skin_closed_bound_mm": 14.593,
+      "skin_open_bound_mm": 22.8156,
+      "global_x_y_min_after_envelope_mm": [
+        352.7365,
+        50.8879
+      ]
+    },
+    "300": {
+      "port_mm": [
+        -73.0,
+        -71.0,
+        37.0132
+      ],
+      "axis": [
+        -0.5199,
+        -0.257,
+        0.8146
+      ],
+      "length_tested_mm": 267.7753225766178,
+      "tip_mm": [
+        -212.2285,
+        -139.8225,
+        255.1474
+      ],
+      "bore_mm": 26.0,
+      "envelope_mm": 30.0,
+      "root_envelope_mm": 30.0,
+      "radial_gap_after_s24_mm": 10.0,
+      "flange_max_v_mm": -51.8877,
+      "shaft_clearance_mm": 5.8623,
+      "upper_wall_ray_count": 433,
+      "upper_wall_sminmax_mm": [
+        [
+          -8.5643,
+          -3.5591
+        ],
+        [
+          8.1989,
+          12.2637
+        ]
+      ],
+      "wall_thickness_parallel_mm": [
+        3.2908,
+        5.6881
+      ],
+      "aperture_span_uv_mm": [
+        25.417,
+        28.2962
+      ],
+      "all_intersected_B_triangles_s_minmax_mm": [
+        -9.9838,
+        14.2521
+      ],
+      "all_B_triangles_count": 2311,
+      "rim_margin_mm": 7.9701,
+      "rim_envelope_margin_mm": 7.9693,
+      "gas_margin_bound_mm": 61.4389,
+      "skin_closed_bound_mm": 34.399,
+      "skin_open_bound_mm": 42.6216,
+      "global_x_y_min_after_envelope_mm": [
+        368.4363,
+        79.1122
+      ]
+    },
+    "600": {
+      "port_mm": [
+        -73.0,
+        -71.0,
+        37.0132
+      ],
+      "axis": [
+        -0.5199,
+        -0.257,
+        0.8146
+      ],
+      "length_tested_mm": 128.14393030196015,
+      "tip_mm": [
+        -139.6278,
+        -103.935,
+        141.4014
+      ],
+      "bore_mm": 26.0,
+      "envelope_mm": 30.0,
+      "root_envelope_mm": 30.0,
+      "radial_gap_after_s24_mm": 10.0,
+      "flange_max_v_mm": -51.8877,
+      "shaft_clearance_mm": 5.8623,
+      "upper_wall_ray_count": 433,
+      "upper_wall_sminmax_mm": [
+        [
+          -8.5643,
+          -3.5591
+        ],
+        [
+          8.1989,
+          12.2637
+        ]
+      ],
+      "wall_thickness_parallel_mm": [
+        3.2908,
+        5.6881
+      ],
+      "aperture_span_uv_mm": [
+        25.417,
+        28.2962
+      ],
+      "all_intersected_B_triangles_s_minmax_mm": [
+        -9.9838,
+        14.2521
+      ],
+      "all_B_triangles_count": 2311,
+      "rim_margin_mm": 7.9701,
+      "rim_envelope_margin_mm": 7.9693,
+      "gas_margin_bound_mm": 69.3241,
+      "skin_closed_bound_mm": 67.1822,
+      "skin_open_bound_mm": 68.2472,
+      "global_x_y_min_after_envelope_mm": [
+        407.8043,
+        149.8859
+      ]
+    }
+  },
+  "stepped_family_envelope": {
+    "port_mm": [
+      -73.0,
+      -71.0,
+      37.0132
+    ],
+    "axis": [
+      -0.5199,
+      -0.257,
+      0.8146
+    ],
+    "length_tested_mm": 280.0,
+    "tip_mm": [
+      -218.5846,
+      -142.9644,
+      265.1058
+    ],
+    "bore_mm": 19.0,
+    "envelope_mm": 38.0,
+    "root_envelope_mm": 30.0,
+    "radial_gap_after_s24_mm": 10.0,
+    "flange_max_v_mm": -47.8877,
+    "shaft_clearance_mm": 1.8623,
+    "upper_wall_ray_count": 433,
+    "upper_wall_sminmax_mm": [
+      [
+        -8.5643,
+        -3.5591
+      ],
+      [
+        8.1989,
+        12.2637
+      ]
+    ],
+    "wall_thickness_parallel_mm": [
+      3.2908,
+      5.6881
+    ],
+    "aperture_span_uv_mm": [
+      18.521,
+      20.6572
+    ],
+    "all_intersected_B_triangles_s_minmax_mm": [
+      -9.9838,
+      14.2521
+    ],
+    "all_B_triangles_count": 2311,
+    "rim_margin_mm": 7.9701,
+    "rim_envelope_margin_mm": 3.9693,
+    "gas_margin_bound_mm": 57.4389,
+    "skin_closed_bound_mm": 26.0509,
+    "skin_open_bound_mm": 34.2735,
+    "global_x_y_min_after_envelope_mm": [
+      360.9897,
+      68.9159
+    ]
+  },
+  "source_hashes": {
+    "prototype/layout.py": "7bd808a642f7a5293adba93f652601cd66b51b7e6d9dd8dcadb44561607ecdf5",
+    "prototype/geometry.py": "dd3873892799f15cca81ec0184d90cddc7a77dee7c12993846e4259d8092c871",
+    "prototype/manufacture.py": "d6b2e7ded1f885de313f241c5c827b3144fd62e35b1a14f73e875a8ef1e7ed53",
+    "research/shell.py": "767c1408868111aaa7de3c7f785947f44d4b120695b369c12c4b66c2d5f2e066",
+    "output/bench/mechanical/stl/B.stl": "66ae26df9b478e2a71640965bf211393053956a8dd5468d2f83c4258249a7c5c"
+  }
+}

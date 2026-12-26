@@ -1,0 +1,320 @@
+{
+  "kind": "SYNTHETIC CHECKS, NO PHYSICAL MEASUREMENTS",
+  "idealized_1kHz": {
+    "kind": "SCREEN ONLY",
+    "notes": [
+      "No pass/fail. Screen only; check original recordings, OFF follow-up, room and listener.",
+      "No background or hardware floor was subtracted. Check the instrument floor separately in each band.",
+      "FFT estimates assume a flat, fixed gain channel and are not a sound level meter."
+    ],
+    "metadata": {
+      "rate_Hz": 48000,
+      "used_channel": 1,
+      "bin_Hz": 1.0,
+      "duration_s": [
+        120.0,
+        120.0,
+        120.0
+      ],
+      "windows": [
+        239,
+        239,
+        239
+      ],
+      "peak_sample": [
+        0.001,
+        0.001,
+        0.001
+      ],
+      "flat_recording_assumed": true,
+      "rpm": 1500,
+      "blades": 8,
+      "blade_pass_Hz": 200.0,
+      "pa_per_unit": 2.0,
+      "candidates": 1,
+      "note": "SYNTHETIC ONLY. Idealized white background plus one bin-centred Hann line. No physical measurements. Time statistics, peaks and counts are dummy values."
+    },
+    "fft_A_band_Hz": [
+      20.0,
+      20000.0
+    ],
+    "fft_A_band_dB": {
+      "before": 25.000000000000053,
+      "on": 25.068291269306716,
+      "after": 25.000000000000053
+    },
+    "fft_A_delta_vs_louder_off_dB": 0.06829126930666263,
+    "rpm_half_span": 0.0,
+    "review": [
+      {
+        "bin_Hz": 200.0,
+        "requested": [
+          [
+            "BPFx1",
+            200.0
+          ]
+        ],
+        "n_bins": 5,
+        "lo_Hz": 197.5,
+        "hi_Hz": 202.5,
+        "effects_to_review": [
+          "spacing_above_0.25percent",
+          "weak_or_invalid_ON_OFF_contrast",
+          "strongest_bin_at_edge"
+        ],
+        "bins_dBSPL": {
+          "before": -8.967983532605693,
+          "on": -8.967983532605693,
+          "after": -8.967983532605693
+        },
+        "highest_bin_Hz": 198.0,
+        "before_after_dB": 0.0,
+        "contrast_dB": 0.0,
+        "PR_dB": -0.06327668770550061,
+        "PR_criterion_dB": 15.989700043360187,
+        "P1_dBSPL": 6.130568582661773,
+        "P1_plus10_dBSPL": 16.130568582661773,
+        "critical_Hz": [
+          148.56327935450412,
+          251.43672064549588
+        ],
+        "local_flat_noise_est_dBSPL": 4.165349103676065,
+        "one_line_est_dBSPL": -162.55619765854985,
+        "approx_tone_minus_mask_dB": -166.7215467622259
+      },
+      {
+        "bin_Hz": 400.0,
+        "requested": [
+          [
+            "BPFx2",
+            400.0
+          ]
+        ],
+        "n_bins": 5,
+        "lo_Hz": 397.5,
+        "hi_Hz": 402.5,
+        "effects_to_review": [
+          "weak_or_invalid_ON_OFF_contrast",
+          "strongest_bin_at_edge"
+        ],
+        "bins_dBSPL": {
+          "before": -8.967983532605693,
+          "on": -8.967983532605693,
+          "after": -8.967983532605693
+        },
+        "highest_bin_Hz": 398.0,
+        "before_after_dB": 0.0,
+        "contrast_dB": 0.0,
+        "PR_dB": -0.044415043280383044,
+        "PR_criterion_dB": 12.979400086720375,
+        "P1_dBSPL": -2.043280236526022,
+        "P1_plus10_dBSPL": 7.956719763473978,
+        "critical_Hz": [
+          344.38777411980254,
+          455.61222588019746
+        ],
+        "local_flat_noise_est_dBSPL": 4.504319161355003,
+        "one_line_est_dBSPL": -157.78498511135322,
+        "approx_tone_minus_mask_dB": -162.28930427270822
+      },
+      {
+        "bin_Hz": 600.0,
+        "requested": [
+          [
+            "BPFx3",
+            600.0
+          ]
+        ],
+        "n_bins": 5,
+        "lo_Hz": 597.5,
+        "hi_Hz": 602.5,
+        "effects_to_review": [
+          "weak_or_invalid_ON_OFF_contrast",
+          "strongest_bin_at_edge"
+        ],
+        "bins_dBSPL": {
+          "before": -8.967983532605693,
+          "on": -8.967983532605693,
+          "after": -8.967983532605693
+        },
+        "highest_bin_Hz": 598.0,
+        "before_after_dB": 0.0,
+        "contrast_dB": 0.0,
+        "PR_dB": 0.021409523313263477,
+        "PR_criterion_dB": 11.218487496163563,
+        "P1_dBSPL": -5.268807238242108,
+        "P1_plus10_dBSPL": 4.731192761757892,
+        "critical_Hz": [
+          541.017892530308,
+          665.4123735470221
+        ],
+        "local_flat_noise_est_dBSPL": 4.990327549354091,
+        "one_line_est_dBSPL": -157.11551721504708,
+        "approx_tone_minus_mask_dB": -162.10584476440118
+      },
+      {
+        "bin_Hz": 800.0,
+        "requested": [
+          [
+            "BPFx4",
+            800.0
+          ]
+        ],
+        "n_bins": 5,
+        "lo_Hz": 797.5,
+        "hi_Hz": 802.5,
+        "effects_to_review": [
+          "weak_or_invalid_ON_OFF_contrast",
+          "strongest_bin_at_edge"
+        ],
+        "bins_dBSPL": {
+          "before": -8.967983532605693,
+          "on": -8.967983532605693,
+          "after": -8.967983532605693
+        },
+        "highest_bin_Hz": 798.0,
+        "before_after_dB": 0.0,
+        "contrast_dB": 0.0,
+        "PR_dB": -2.251013548259058,
+        "PR_criterion_dB": 9.969100130080564,
+        "P1_dBSPL": -6.6800582302695695,
+        "P1_plus10_dBSPL": 3.3199417697304305,
+        "critical_Hz": [
+          732.3180780414233,
+          873.9371854804855
+        ],
+        "local_flat_noise_est_dBSPL": 5.553534953017727,
+        "one_line_est_dBSPL": -155.1525707636074,
+        "approx_tone_minus_mask_dB": -160.70610571662513
+      },
+      {
+        "bin_Hz": 1000.0,
+        "requested": [
+          [
+            "BPFx5",
+            1000.0
+          ],
+          [
+            "candidate",
+            1000.0
+          ]
+        ],
+        "n_bins": 5,
+        "lo_Hz": 997.5,
+        "hi_Hz": 1002.5,
+        "effects_to_review": [
+          "ON_excess_in_this_band",
+          "check_masking_by_listening"
+        ],
+        "bins_dBSPL": {
+          "before": -8.967983532605693,
+          "on": 7.108529593867383,
+          "after": -8.967983532605693
+        },
+        "highest_bin_Hz": 1000.0,
+        "before_after_dB": 0.0,
+        "contrast_dB": 16.076513126473074,
+        "PR_dB": 3.563388687342794,
+        "PR_criterion_dB": 9.0,
+        "P1_dBSPL": -7.257581091201397,
+        "P1_plus10_dBSPL": 2.7424189087986033,
+        "critical_Hz": [
+          922.1755330437043,
+          1084.3922487288626
+        ],
+        "local_flat_noise_est_dBSPL": 6.143272466298598,
+        "one_line_est_dBSPL": 6.999999999999997,
+        "approx_tone_minus_mask_dB": 0.8567275337014003
+      }
+    ]
+  },
+  "low75": {
+    "bin_Hz": 75.0,
+    "requested": [
+      [
+        "BPFx1",
+        75.0
+      ],
+      [
+        "candidate",
+        75.0
+      ]
+    ],
+    "n_bins": 5,
+    "lo_Hz": 72.5,
+    "hi_Hz": 77.5,
+    "effects_to_review": [
+      "spacing_not_below_1percent",
+      "spacing_above_0.25percent",
+      "ON_excess_in_this_band",
+      "PR_not_available",
+      "check_masking_by_listening"
+    ],
+    "bins_dBSPL": {
+      "before": -8.967983532605693,
+      "on": 28.00087285542307,
+      "after": -8.967983532605693
+    },
+    "highest_bin_Hz": 75.0,
+    "before_after_dB": 0.0,
+    "contrast_dB": 36.96885638802876,
+    "PR_dB": null,
+    "PR_criterion_dB": null,
+    "P1_dBSPL": 22.3964909735162,
+    "P1_plus10_dBSPL": 32.3964909735162,
+    "critical_Hz": [
+      24.796482244994785,
+      125.20351775500521
+    ],
+    "local_flat_noise_est_dBSPL": 4.059957872457659,
+    "one_line_est_dBSPL": 28.0,
+    "approx_tone_minus_mask_dB": 23.94004212754234
+  },
+  "integration": {
+    "status": "passed numeric budget formulas, 243 binomial decisions, WAV to NPZ to review",
+    "synthetic_real_serialization": {
+      "bin_Hz": 1000.0,
+      "requested": [
+        [
+          "BPFx5",
+          1000.0
+        ],
+        [
+          "candidate",
+          1000.0
+        ]
+      ],
+      "n_bins": 5,
+      "lo_Hz": 997.5,
+      "hi_Hz": 1002.5,
+      "effects_to_review": [
+        "ON_excess_in_this_band",
+        "check_masking_by_listening"
+      ],
+      "bins_dBSPL": {
+        "before": -9.082627044317324,
+        "on": 7.0556868618821404,
+        "after": -9.083518399416
+      },
+      "highest_bin_Hz": 1000.0,
+      "before_after_dB": 0.0008913550986772026,
+      "contrast_dB": 16.138313906199464,
+      "PR_dB": 3.5223102839974563,
+      "PR_criterion_dB": 9.0,
+      "P1_dBSPL": -7.257581091201397,
+      "P1_plus10_dBSPL": 2.7424189087986033,
+      "critical_Hz": [
+        922.1755330437043,
+        1084.3922487288626
+      ],
+      "local_flat_noise_est_dBSPL": 6.094186554864139,
+      "one_line_est_dBSPL": 6.947062160527527,
+      "approx_tone_minus_mask_dB": 0.8528756056633874
+    },
+    "fft_A_band_dB": {
+      "before": 25.018530090560045,
+      "on": 25.060067621920066,
+      "after": 24.980020468575084
+    }
+  }
+}

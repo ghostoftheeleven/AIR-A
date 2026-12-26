@@ -1,0 +1,9 @@
+name,mode,objects,min_static_and_scaled_mm,max_gap_discrepancy_mm
+S,normal,518,3.8517770758,1.39e-08
+S,extra_inward,518,3.8517770758,1.77e-08
+E,normal,518,5.3517770758,1.4e-08
+E,extra_inward,518,1.9984223292,1.67e-08
+A,normal,518,5.3517770758,1.45e-08
+A,extra_inward,518,2.5167813212,3.82e-08
+B,normal,518,6.3517770758,1.28e-08
+B,extra_inward,518,6.3517770758,1.38e-08

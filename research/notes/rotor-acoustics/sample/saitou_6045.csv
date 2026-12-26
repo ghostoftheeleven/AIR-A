@@ -1,0 +1,6 @@
+angle_deg_from_below,distance_from_center_m,hovering_props,buoyancy_deficit_approx_gf,total_support_from_deficit_approx_mN,nominal_per_prop_symmetric_mN,rpm,SPL_system_dB,A_SPL_system_dB,room_SPL_dB,room_A_SPL_dB,ref_multirotor_SPL_dB,ref_multirotor_A_SPL_dB
+0,2,2,5,49.03,24.52,,58.0,43.9,34.9,17.1,81.0,67.0
+45,2,2,5,49.03,24.52,,57.8,43.9,34.9,17.1,67.0,66.5
+90,2,2,5,49.03,24.52,,60.8,50.7,34.9,17.1,61.5,60.4
+135,2,2,5,49.03,24.52,,61.3,43.9,34.9,17.1,66.2,65.4
+180,2,2,5,49.03,24.52,,60.3,41.6,34.9,17.1,70.0,69.6

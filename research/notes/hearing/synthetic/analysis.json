@@ -1,0 +1,27 @@
+{
+  "rate_Hz": 48000,
+  "used_channel": 1,
+  "bin_Hz": 1.0,
+  "duration_s": [
+    120.0,
+    120.0,
+    120.0
+  ],
+  "windows": [
+    239,
+    239,
+    239
+  ],
+  "peak_sample": [
+    0.001,
+    0.001,
+    0.001
+  ],
+  "flat_recording_assumed": true,
+  "rpm": 1500,
+  "blades": 8,
+  "blade_pass_Hz": 200.0,
+  "pa_per_unit": 2.0,
+  "candidates": 1,
+  "note": "SYNTHETIC ONLY. Idealized white background plus one bin-centred Hann line. No physical measurements. Time statistics, peaks and counts are dummy values."
+}

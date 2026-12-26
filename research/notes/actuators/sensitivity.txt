@@ -1,0 +1,54 @@
+eta 0.0 goal [206.115 -89.614   0.   ] if applied to normal ports [199.886 -80.717   6.719]
+fraction towards normal 0 flank/face 147.4 147.4
+fraction towards normal 0.25 flank/face 145.0 162.1
+fraction towards normal 0.5 flank/face 144.7 184.6
+fraction towards normal 0.75 flank/face 145.9 219.3
+fraction towards normal 1.0 flank/face 145.4 242.3
+yaw relative to nominal, T=12 s, beta=.6
+command [mNm] and thrust [mN] -30 147.43 132.44
+command [mNm] and thrust [mN] -15 147.43 134.09
+command [mNm] and thrust [mN] 0 147.43 145.4
+command [mNm] and thrust [mN] 15 147.43 156.72
+command [mNm] and thrust [mN] 30 147.43 168.03
+eta 0.5 goal [ 206.115 -168.224    0.   ] if applied to normal ports [ 211.315 -151.523   12.614]
+fraction towards normal 0 flank/face 177.3 177.3
+fraction towards normal 0.25 flank/face 172.9 193.3
+fraction towards normal 0.5 flank/face 172.1 217.7
+fraction towards normal 0.75 flank/face 175.5 254.6
+fraction towards normal 1.0 flank/face 183.4 282.5
+yaw relative to nominal, T=12 s, beta=.6
+command [mNm] and thrust [mN] -30 177.27 183.41
+command [mNm] and thrust [mN] -15 177.27 183.41
+command [mNm] and thrust [mN] 0 177.27 183.41
+command [mNm] and thrust [mN] 15 177.27 183.41
+command [mNm] and thrust [mN] 30 177.27 192.14
+eta 1.0 goal [ 206.115 -246.834    0.   ] if applied to normal ports [ 198.159 -209.219   15.338]
+fraction towards normal 0 flank/face 207.1 207.1
+fraction towards normal 0.25 flank/face 206.4 222.0
+fraction towards normal 0.5 flank/face 210.2 250.8
+fraction towards normal 0.75 flank/face 219.1 289.9
+fraction towards normal 1.0 flank/face 234.4 322.7
+yaw relative to nominal, T=12 s, beta=.6
+command [mNm] and thrust [mN] -30 207.12 234.38
+command [mNm] and thrust [mN] -15 207.12 234.38
+command [mNm] and thrust [mN] 0 207.12 234.38
+command [mNm] and thrust [mN] 15 207.12 234.38
+command [mNm] and thrust [mN] 30 207.12 234.38
+azimuth 37.146472
+face k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [-4.400e-03  2.461e-01 -9.000e-04  2.096e-01  6.969e-01  9.120e-01]
+flank k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.5839 0.1159 0.2105 0.5059 1.6823 2.2015]
+azimuth 43.061669
+face k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.1001 0.2126 0.0243 0.2426 0.8065 1.0554]
+flank k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.5598 0.1183 0.2183 0.4959 1.6488 2.1576]
+azimuth 45.0
+face k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.1286 0.204  0.0325 0.2528 0.8406 1.1   ]
+flank k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.5517 0.1193 0.2203 0.4914 1.6339 2.1382]
+azimuth 46.720531
+face k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.152  0.1971 0.0398 0.2617 0.87   1.1386]
+flank k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.5443 0.1204 0.2219 0.487  1.6192 2.119 ]
+azimuth 55.38885781546961
+face k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.2501 0.1704 0.0757 0.3026 1.006  1.3166]
+flank k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.5047 0.128  0.2269 0.4581 1.5231 1.9932]
+azimuth 65.388858
+face k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.3369 0.1512 0.1149 0.3411 1.1342 1.4843]
+flank k,reach (m),margin to edge (m),width (m),free ratios 64.8/84.8 mm [0.4507 0.1424 0.1856 0.4118 1.3693 1.7919]

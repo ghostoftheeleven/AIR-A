@@ -1,0 +1,275 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 420 297" font-family="DejaVu Sans, sans-serif">
+  <rect x="0" y="0" width="420" height="297" fill="white" />
+  <text x="14.0000" y="14.0000" fill="#202e38" font-size="5.5" font-weight="bold" text-anchor="start">AIR-A    Угловые ламели  /  Монтажные проекции</text>
+  <text x="14.0000" y="21.0000" fill="#202e38" font-size="3.2" font-weight="normal" text-anchor="start">А3 в масштабе 1∶1 при печати без подгонки. Проверьте масштаб по отрезку внизу. Все размеры в мм.</text>
+  <text x="14.0000" y="27.0000" fill="#202e38" font-size="3.2" font-weight="normal" text-anchor="start">Медные линии идут в сторону начала окна, синие к вершине U. Чёрные точки отмечают оси стоек. Просвет по высоте 74.</text>
+  <text x="14.0000" y="42.0000" fill="#202e38" font-size="4" font-weight="bold" text-anchor="start">HU    26 каналов     /     от 20 до 340 по внешней кромке   /   шаг 12.308</text>
+  <text x="36.0800" y="49.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Наружная кромка</text>
+  <text x="383.9200" y="49.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="end">к вершине U  →</text>
+  <line x1="36.0800" y1="52.0000" x2="383.9200" y2="52.0000" stroke="#82969e" stroke-width="0.15" />
+  <line x1="36.0800" y1="72.0000" x2="383.9200" y2="72.0000" stroke="#82969e" stroke-width="0.15" />
+  <line x1="47.8994" y1="52.0000" x2="36.0800" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="47.8994" y1="52.0000" x2="47.8994" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="36.0800" y1="72.0000" x2="36.0800" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="36.0800" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">1</text>
+  <line x1="60.2071" y1="52.0000" x2="48.3877" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="60.2071" y1="52.0000" x2="60.2071" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="48.3877" y1="72.0000" x2="48.3877" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="48.3877" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">2</text>
+  <line x1="72.5148" y1="52.0000" x2="60.3779" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="72.5148" y1="52.0000" x2="72.5148" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="60.3779" y1="72.0000" x2="60.3779" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="60.3779" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">3</text>
+  <line x1="84.8225" y1="52.0000" x2="72.3682" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="84.8225" y1="52.0000" x2="84.8225" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="72.3682" y1="72.0000" x2="72.3682" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="72.3682" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">4</text>
+  <line x1="97.1302" y1="52.0000" x2="84.3584" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="97.1302" y1="52.0000" x2="97.1302" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="84.3584" y1="72.0000" x2="84.3584" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="84.3584" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">5</text>
+  <line x1="109.4379" y1="52.0000" x2="96.3487" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="109.4379" y1="52.0000" x2="109.4379" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="96.3487" y1="72.0000" x2="96.3487" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="96.3487" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">6</text>
+  <line x1="121.7456" y1="52.0000" x2="108.3389" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="121.7456" y1="52.0000" x2="121.7456" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="108.3389" y1="72.0000" x2="108.3389" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="108.3389" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">7</text>
+  <line x1="134.0533" y1="52.0000" x2="120.3292" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="134.0533" y1="52.0000" x2="134.0533" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="120.3292" y1="72.0000" x2="120.3292" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="120.3292" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">8</text>
+  <line x1="146.3609" y1="52.0000" x2="132.3194" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="146.3609" y1="52.0000" x2="146.3609" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="132.3194" y1="72.0000" x2="132.3194" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="132.3194" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">9</text>
+  <line x1="158.6686" y1="52.0000" x2="144.3097" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="158.6686" y1="52.0000" x2="158.6686" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="144.3097" y1="72.0000" x2="144.3097" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="144.3097" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">10</text>
+  <line x1="170.9763" y1="52.0000" x2="156.1389" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="170.9763" y1="52.0000" x2="170.9763" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="156.1389" y1="72.0000" x2="156.1389" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="156.1389" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">11</text>
+  <line x1="183.2840" y1="52.0000" x2="166.8901" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="183.2840" y1="52.0000" x2="183.2840" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="166.8901" y1="72.0000" x2="166.8901" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="166.8901" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">12</text>
+  <line x1="195.5917" y1="52.0000" x2="177.6414" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="195.5917" y1="52.0000" x2="195.5917" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="177.6414" y1="72.0000" x2="177.6414" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="177.6414" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">13</text>
+  <line x1="207.8994" y1="52.0000" x2="188.3926" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="207.8994" y1="52.0000" x2="207.8994" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="188.3926" y1="72.0000" x2="188.3926" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="188.3926" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">14</text>
+  <line x1="220.2071" y1="52.0000" x2="199.1438" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="220.2071" y1="52.0000" x2="220.2071" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="199.1438" y1="72.0000" x2="199.1438" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="199.1438" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">15</text>
+  <line x1="232.5148" y1="52.0000" x2="209.8950" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="232.5148" y1="52.0000" x2="232.5148" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="209.8950" y1="72.0000" x2="209.8950" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="209.8950" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">16</text>
+  <line x1="244.8225" y1="52.0000" x2="220.6463" y2="72.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="244.8225" y1="52.0000" x2="244.8225" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="220.6463" y1="72.0000" x2="220.6463" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="220.6463" y="76.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">17</text>
+  <line x1="244.8225" y1="52.0000" x2="268.8348" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="244.8225" y1="52.0000" x2="244.8225" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="268.8348" y1="72.0000" x2="268.8348" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="268.8348" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">18</text>
+  <line x1="257.1302" y1="52.0000" x2="278.8047" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="257.1302" y1="52.0000" x2="257.1302" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="278.8047" y1="72.0000" x2="278.8047" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="278.8047" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">19</text>
+  <line x1="269.4379" y1="52.0000" x2="288.7746" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="269.4379" y1="52.0000" x2="269.4379" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="288.7746" y1="72.0000" x2="288.7746" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="288.7746" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">20</text>
+  <line x1="281.7456" y1="52.0000" x2="299.5977" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="281.7456" y1="52.0000" x2="281.7456" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="299.5977" y1="72.0000" x2="299.5977" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="299.5977" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">21</text>
+  <line x1="294.0533" y1="52.0000" x2="311.6001" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="294.0533" y1="52.0000" x2="294.0533" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="311.6001" y1="72.0000" x2="311.6001" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="311.6001" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">22</text>
+  <line x1="306.3609" y1="52.0000" x2="323.6026" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="306.3609" y1="52.0000" x2="306.3609" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="323.6026" y1="72.0000" x2="323.6026" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="323.6026" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">23</text>
+  <line x1="318.6686" y1="52.0000" x2="335.6050" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="318.6686" y1="52.0000" x2="318.6686" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="335.6050" y1="72.0000" x2="335.6050" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="335.6050" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">24</text>
+  <line x1="330.9763" y1="52.0000" x2="347.6075" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="330.9763" y1="52.0000" x2="330.9763" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="347.6075" y1="72.0000" x2="347.6075" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="347.6075" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">25</text>
+  <line x1="343.2840" y1="52.0000" x2="359.6099" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="343.2840" y1="52.0000" x2="343.2840" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="359.6099" y1="72.0000" x2="359.6099" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="359.6099" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">26</text>
+  <line x1="355.5917" y1="52.0000" x2="371.6123" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="355.5917" y1="52.0000" x2="355.5917" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="371.6123" y1="72.0000" x2="371.6123" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="371.6123" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">27</text>
+  <line x1="367.8994" y1="52.0000" x2="383.9200" y2="72.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="367.8994" y1="52.0000" x2="367.8994" y2="51.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="383.9200" y1="72.0000" x2="383.9200" y2="73.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="383.9200" y="76.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">28</text>
+  <line x1="32.0800" y1="52.0000" x2="32.0800" y2="72.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="30.0800" y="63.0000" fill="#202e38" font-size="2.5" font-weight="normal" text-anchor="end">20</text>
+  <circle cx="37.8994" cy="62.0000" r="0.35" fill="#0b1118" />
+  <circle cx="93.8994" cy="62.0000" r="0.35" fill="#0b1118" />
+  <circle cx="155.3994" cy="62.0000" r="0.35" fill="#0b1118" />
+  <circle cx="213.3994" cy="62.0000" r="0.35" fill="#0b1118" />
+  <circle cx="264.3994" cy="62.0000" r="0.35" fill="#0b1118" />
+  <circle cx="323.8994" cy="62.0000" r="0.35" fill="#0b1118" />
+  <circle cx="381.8994" cy="62.0000" r="0.35" fill="#0b1118" />
+  <text x="36.0800" y="83.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Внутренняя кромка от 8.18 до 356.02 вдоль стороны. Номера лент по fan_slats.csv.</text>
+  <text x="36.0800" y="89.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Оси стоек на глубине 10.   10   ·   66   ·   127.5   ·   185.5   ·   236.5   ·   296   ·   354</text>
+  <text x="36.0800" y="95.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Верх и низ одинаковы в плане. Для зеркальных секторов переносить оси от H или E к своей вершине U.</text>
+  <text x="14.0000" y="124.0000" fill="#202e38" font-size="4" font-weight="bold" text-anchor="start">EU    20 каналов     /     от 100 до 450 по внешней кромке   /   шаг 17.500</text>
+  <text x="16.0354" y="131.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Наружная кромка</text>
+  <text x="403.9646" y="131.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="end">к вершине U  →</text>
+  <line x1="16.0354" y1="134.0000" x2="403.9646" y2="134.0000" stroke="#82969e" stroke-width="0.15" />
+  <line x1="16.0354" y1="154.0000" x2="403.9646" y2="154.0000" stroke="#82969e" stroke-width="0.15" />
+  <line x1="43.7823" y1="134.0000" x2="16.0354" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="43.7823" y1="134.0000" x2="43.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="16.0354" y1="154.0000" x2="16.0354" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="16.0354" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">1</text>
+  <line x1="61.2823" y1="134.0000" x2="33.5354" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="61.2823" y1="134.0000" x2="61.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="33.5354" y1="154.0000" x2="33.5354" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="33.5354" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">2</text>
+  <line x1="78.7823" y1="134.0000" x2="50.6415" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="78.7823" y1="134.0000" x2="78.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="50.6415" y1="154.0000" x2="50.6415" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="50.6415" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">3</text>
+  <line x1="96.2823" y1="134.0000" x2="67.7477" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="96.2823" y1="134.0000" x2="96.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="67.7477" y1="154.0000" x2="67.7477" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="67.7477" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">4</text>
+  <line x1="113.7823" y1="134.0000" x2="84.8538" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="113.7823" y1="134.0000" x2="113.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="84.8538" y1="154.0000" x2="84.8538" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="84.8538" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">5</text>
+  <line x1="131.2823" y1="134.0000" x2="101.9599" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="131.2823" y1="134.0000" x2="131.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="101.9599" y1="154.0000" x2="101.9599" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="101.9599" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">6</text>
+  <line x1="148.7823" y1="134.0000" x2="119.0661" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="148.7823" y1="134.0000" x2="148.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="119.0661" y1="154.0000" x2="119.0661" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="119.0661" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">7</text>
+  <line x1="166.2823" y1="134.0000" x2="136.1722" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="166.2823" y1="134.0000" x2="166.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="136.1722" y1="154.0000" x2="136.1722" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="136.1722" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">8</text>
+  <line x1="183.7823" y1="134.0000" x2="153.2784" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="183.7823" y1="134.0000" x2="183.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="153.2784" y1="154.0000" x2="153.2784" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="153.2784" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">9</text>
+  <line x1="201.2823" y1="134.0000" x2="170.3845" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="201.2823" y1="134.0000" x2="201.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="170.3845" y1="154.0000" x2="170.3845" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="170.3845" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">10</text>
+  <line x1="218.7823" y1="134.0000" x2="187.4906" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="218.7823" y1="134.0000" x2="218.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="187.4906" y1="154.0000" x2="187.4906" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="187.4906" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">11</text>
+  <line x1="236.2823" y1="134.0000" x2="204.5968" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="236.2823" y1="134.0000" x2="236.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="204.5968" y1="154.0000" x2="204.5968" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="204.5968" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">12</text>
+  <line x1="253.7823" y1="134.0000" x2="221.7029" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="253.7823" y1="134.0000" x2="253.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="221.7029" y1="154.0000" x2="221.7029" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="221.7029" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">13</text>
+  <line x1="271.2823" y1="134.0000" x2="238.8090" y2="154.0000" stroke="#a84b20" stroke-width="0.22" />
+  <line x1="271.2823" y1="134.0000" x2="271.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="238.8090" y1="154.0000" x2="238.8090" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="238.8090" y="158.5000" fill="#a84b20" font-size="2.75" font-weight="normal" text-anchor="middle">14</text>
+  <line x1="271.2823" y1="134.0000" x2="300.0639" y2="154.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="271.2823" y1="134.0000" x2="271.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="300.0639" y1="154.0000" x2="300.0639" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="300.0639" y="158.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">15</text>
+  <line x1="288.7823" y1="134.0000" x2="314.1806" y2="154.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="288.7823" y1="134.0000" x2="288.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="314.1806" y1="154.0000" x2="314.1806" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="314.1806" y="158.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">16</text>
+  <line x1="306.2823" y1="134.0000" x2="328.2974" y2="154.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="306.2823" y1="134.0000" x2="306.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="328.2974" y1="154.0000" x2="328.2974" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="328.2974" y="158.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">17</text>
+  <line x1="323.7823" y1="134.0000" x2="342.4142" y2="154.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="323.7823" y1="134.0000" x2="323.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="342.4142" y1="154.0000" x2="342.4142" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="342.4142" y="158.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">18</text>
+  <line x1="341.2823" y1="134.0000" x2="356.5310" y2="154.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="341.2823" y1="134.0000" x2="341.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="356.5310" y1="154.0000" x2="356.5310" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="356.5310" y="158.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">19</text>
+  <line x1="358.7823" y1="134.0000" x2="370.6478" y2="154.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="358.7823" y1="134.0000" x2="358.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="370.6478" y1="154.0000" x2="370.6478" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="370.6478" y="158.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">20</text>
+  <line x1="376.2823" y1="134.0000" x2="386.4646" y2="154.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="376.2823" y1="134.0000" x2="376.2823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="386.4646" y1="154.0000" x2="386.4646" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="386.4646" y="158.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">21</text>
+  <line x1="393.7823" y1="134.0000" x2="403.9646" y2="154.0000" stroke="#086982" stroke-width="0.22" />
+  <line x1="393.7823" y1="134.0000" x2="393.7823" y2="133.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="403.9646" y1="154.0000" x2="403.9646" y2="155.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="403.9646" y="158.5000" fill="#086982" font-size="2.75" font-weight="normal" text-anchor="middle">22</text>
+  <line x1="12.0354" y1="134.0000" x2="12.0354" y2="154.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="10.0354" y="145.0000" fill="#202e38" font-size="2.5" font-weight="normal" text-anchor="end">20</text>
+  <circle cx="23.2823" cy="144.0000" r="0.35" fill="#0b1118" />
+  <circle cx="88.2823" cy="144.0000" r="0.35" fill="#0b1118" />
+  <circle cx="144.7823" cy="144.0000" r="0.35" fill="#0b1118" />
+  <circle cx="209.7823" cy="144.0000" r="0.35" fill="#0b1118" />
+  <circle cx="273.2823" cy="144.0000" r="0.35" fill="#0b1118" />
+  <circle cx="338.2823" cy="144.0000" r="0.35" fill="#0b1118" />
+  <circle cx="394.7823" cy="144.0000" r="0.35" fill="#0b1118" />
+  <text x="16.0354" y="165.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Внутренняя кромка от 72.25 до 460.18 вдоль стороны. Номера лент по fan_slats.csv.</text>
+  <text x="16.0354" y="171.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Оси стоек на глубине 10.   79.5   ·   144.5   ·   201   ·   266   ·   329.5   ·   394.5   ·   451</text>
+  <text x="16.0354" y="177.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Верх и низ одинаковы в плане. Для зеркальных секторов переносить оси от H или E к своей вершине U.</text>
+  <text x="14.0000" y="196.0000" fill="#202e38" font-size="4" font-weight="bold" text-anchor="start">Сечение по высоте одной прямой ламели</text>
+  <line x1="16.0000" y1="202.0000" x2="48.0000" y2="202.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="48.0000" y1="202.0000" x2="16.0000" y2="202.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="16.0000" y1="286.8000" x2="48.0000" y2="286.8000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="48.0000" y1="286.8000" x2="16.0000" y2="286.8000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="16.0000" y1="207.4000" x2="48.0000" y2="207.4000" stroke="#086982" stroke-width="0.15" />
+  <line x1="16.0000" y1="232.0667" x2="48.0000" y2="232.0667" stroke="#086982" stroke-width="0.15" />
+  <line x1="16.0000" y1="256.7333" x2="48.0000" y2="256.7333" stroke="#086982" stroke-width="0.15" />
+  <line x1="16.0000" y1="281.4000" x2="48.0000" y2="281.4000" stroke="#086982" stroke-width="0.15" />
+  <line x1="16.0000" y1="207.4000" x2="16.0000" y2="281.4000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="48.0000" y1="207.4000" x2="48.0000" y2="281.4000" stroke="#202e38" stroke-width="0.15" />
+  <text x="53.0000" y="206.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Трубка Ø4,8 и пластина 0,20</text>
+  <text x="53.0000" y="223.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Рабочий пролёт 24,67</text>
+  <text x="53.0000" y="235.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Поперечная диафрагма</text>
+  <text x="53.0000" y="261.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Поперечная диафрагма</text>
+  <text x="53.0000" y="285.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Пластина 0,20 и трубка Ø4,8</text>
+  <text x="170.0000" y="209.0000" fill="#202e38" font-size="3.2" font-weight="normal" text-anchor="start">Припуск на заклейку по 2 мм сверху и снизу каждой ленты.</text>
+  <text x="170.0000" y="217.0000" fill="#202e38" font-size="3.2" font-weight="normal" text-anchor="start">Ширину развёртки берите из столбца width_mm. Сечение слева условной ширины.</text>
+  <text x="170.0000" y="225.0000" fill="#202e38" font-size="3.2" font-weight="normal" text-anchor="start">Перемычку в месте схождения двух групп закройте непрерывным чёрным швом.</text>
+  <text x="170.0000" y="233.0000" fill="#202e38" font-size="3.2" font-weight="normal" text-anchor="start">Схема для неподвижной проверки геометрии. Защиту лопастей считать отдельно.</text>
+  <text x="170.0000" y="254.0000" fill="#202e38" font-size="3.4" font-weight="bold" text-anchor="start">Контроль масштаба     100 мм</text>
+  <line x1="170.0000" y1="261.0000" x2="270.0000" y2="261.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="170.0000" y1="261.0000" x2="170.0000" y2="257.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="180.0000" y1="261.0000" x2="180.0000" y2="259.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="190.0000" y1="261.0000" x2="190.0000" y2="259.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="200.0000" y1="261.0000" x2="200.0000" y2="259.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="210.0000" y1="261.0000" x2="210.0000" y2="259.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="220.0000" y1="261.0000" x2="220.0000" y2="257.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="230.0000" y1="261.0000" x2="230.0000" y2="259.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="240.0000" y1="261.0000" x2="240.0000" y2="259.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="250.0000" y1="261.0000" x2="250.0000" y2="259.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="260.0000" y1="261.0000" x2="260.0000" y2="259.0000" stroke="#202e38" stroke-width="0.15" />
+  <line x1="270.0000" y1="261.0000" x2="270.0000" y2="257.0000" stroke="#202e38" stroke-width="0.15" />
+  <text x="170.0000" y="274.0000" fill="#202e38" font-size="3" font-weight="normal" text-anchor="start">Детали корпуса, герметизация, клей и привод в масштабе здесь не показаны.</text>
+</svg>
